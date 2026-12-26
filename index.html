@@ -2,10 +2,10 @@
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Steel Center | Cairo's Stainless Steel, Turbo Flanges & Exhaust Supply Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Steel Center | Cairo Stainless Steel, Flanges &amp; Exhaust Supplies</title>
+  <meta name="description" content="Cairo B2B & retail distributor of SS304/316L stainless steel, pipes, turbo flanges, V-band kits, and TIG/MIG welding tools." />
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -13,21 +13,10 @@
 </head>
 <body class="antialiased selection:bg-sky-200 selection:text-slate-900">
 
-<!-- Chosen Palette: Brushed Stainless Steel & Cool Slate Neutrals (#f8fafc background, #ffffff cards, #334155/#0f172a gunmetal text, #cbd5e1/#94a3b8 metallic silver accents, subtle #0ea5e9 TIG arc blue highlight, #16a34a WhatsApp action). -->
-
-<!-- Application Structure Plan: Designed as a conversion-focused industrial SPA for Cairo fabrication shops and B2B buyers. It organizes the Steel Center report into: (1) Sticky Navigation with stainless-steel logo identity and quick quote access; (2) Hero Overview highlighting core alloy capabilities and instant WhatsApp routing; (3) Interactive Product Catalog with category filtering (Stainless Steel, Pipes, Flanges, Welding) and one-click quote pre-fill; (4) Interactive Engineering & Specs Explorer featuring a Canvas-based Pipe Weight/Dimension Chart (Chart.js) and a dynamic Turbo Flange Bolt-Pattern & Welding Consumable selector; (5) Trust & Reliability Badges tailored to Cairo's industrial market; (6) Direct WhatsApp Quote Builder & Cairo Location Footer. This structure prioritizes rapid spec verification and quote generation over passive reading. -->
-
-<!-- Visualization & Content Choices:
-1. Pipe Weight & OD Comparison -> Goal: Compare -> Grouped Bar Chart (Chart.js Canvas) -> Hover tooltips & dataset toggle -> Lets buyers quickly compare nominal OD vs. calculated weight (kg/m) for SCH 10/40 and exhaust tubing -> Library: Chart.js (NO SVG).
-2. Turbo Flange & Welding Specs -> Goal: Organize/Inform -> Interactive Tabbed Tables & Detail Cards (HTML/Tailwind + JS) -> Click to filter by flange family or filler rod -> Fast workshop lookup without scrolling -> Pure HTML/CSS/JS (NO SVG/Mermaid).
-3. Logo Emblem -> Goal: Brand Identity -> Styled CSS/Unicode geometric monogram representing the hexagonal beveled 'S' emblem recolored to brushed stainless steel, plus `.logo-stainless` CSS filter class ready for the user's raster file -> Pure HTML/CSS (NO SVG). -->
-
-<!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
-
   <header class="sticky top-0 z-50 border-b border-slate-300 bg-white/95 backdrop-blur-md">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-      <a href="#top" class="flex items-center gap-3 focus:outline-none">
-        <div class="flex h-11 w-11 items-center justify-center rounded-lg border-2 border-slate-400 bg-gradient-to-br from-slate-100 via-slate-300 to-slate-500 shadow-inner">
+      <a href="index.html" class="flex items-center gap-3 focus:outline-none">
+        <div id="site-logo" class="flex h-11 w-11 items-center justify-center rounded-lg border-2 border-slate-400 bg-gradient-to-br from-slate-100 via-slate-300 to-slate-500 shadow-inner overflow-hidden">
           <span class="font-display text-2xl font-extrabold tracking-tighter text-slate-900">S</span>
         </div>
         <div class="leading-none">
@@ -37,17 +26,17 @@
       </a>
 
       <nav class="hidden items-center gap-7 md:flex">
-        <a href="#products" class="text-sm font-semibold text-slate-600 transition hover:text-slate-900">Products</a>
-        <a href="#specs-dashboard" class="text-sm font-semibold text-slate-600 transition hover:text-slate-900">Specs &amp; Data</a>
+        <a href="index.html" class="text-sm font-bold text-slate-900">Home</a>
+        <a href="#categories" class="text-sm font-semibold text-slate-600 transition hover:text-slate-900">Products</a>
         <a href="#why-us" class="text-sm font-semibold text-slate-600 transition hover:text-slate-900">Why Choose Us</a>
-        <a href="#contact" class="text-sm font-semibold text-slate-600 transition hover:text-slate-900">Contact</a>
+        <a href="contact.html" class="text-sm font-semibold text-slate-600 transition hover:text-slate-900">Contact Us</a>
       </nav>
 
       <div class="flex items-center gap-3">
         <a href="tel:01158189240" class="hidden text-xs font-bold tracking-wide text-slate-600 transition hover:text-sky-600 lg:inline-flex">
           &#9742; 01158189240
         </a>
-        <a href="#contact" class="btn-stainless rounded-md px-4 py-2 text-xs font-bold uppercase tracking-wider sm:px-5 sm:text-sm">
+        <a href="contact.html" class="btn-stainless rounded-md px-4 py-2 text-xs font-bold uppercase tracking-wider sm:px-5 sm:text-sm">
           Get a Quote
         </a>
         <button id="mobile-menu-btn" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-slate-300 text-slate-700 hover:bg-slate-100 md:hidden" aria-label="Toggle menu">
@@ -58,10 +47,12 @@
 
     <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 pb-4 pt-2 md:hidden">
       <nav class="flex flex-col gap-1">
-        <a href="#products" class="mobile-link rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Products &amp; Supplies</a>
-        <a href="#specs-dashboard" class="mobile-link rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Engineering Specs &amp; Chart</a>
-        <a href="#why-us" class="mobile-link rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Why Choose Us</a>
-        <a href="#contact" class="mobile-link rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Contact &amp; Location</a>
+        <a href="index.html" class="rounded-md bg-slate-100 px-3 py-2 text-sm font-bold text-slate-900">Home</a>
+        <a href="pipes.html" class="rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Pipes &amp; Exhaust Tubing</a>
+        <a href="flanges.html" class="rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Turbo Flanges &amp; V-Bands</a>
+        <a href="stainless.html" class="rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Stainless Sheets &amp; Bars</a>
+        <a href="welding.html" class="rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Welding Tools &amp; Rods</a>
+        <a href="contact.html" class="rounded-md px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">Contact Us</a>
         <a href="https://wa.me/201158189240?text=Hello%20Steel%20Center%2C%20I%20would%20like%20to%20request%20a%20price%20quote." target="_blank" rel="noopener noreferrer" class="mt-2 rounded-md bg-emerald-600 px-4 py-2.5 text-center text-sm font-bold text-white">
           WhatsApp Quote — 01158189240
         </a>
@@ -69,396 +60,156 @@
     </div>
   </header>
 
-  <main id="top">
+  <main>
     <section class="brushed-bg border-b border-slate-300">
-      <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-20">
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-20">
         <div class="lg:col-span-7">
           <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-slate-700 shadow-sm">
             <span class="inline-block h-2 w-2 rounded-full bg-sky-500"></span>
-            Cairo B2B &amp; Retail Industrial Distributor
+            Cairo B2B &amp; Retail Distributor
           </div>
           <h1 class="font-display text-4xl font-extrabold uppercase leading-[1.03] tracking-wide text-slate-900 sm:text-6xl">
             Cairo’s Source for <span class="text-slate-600">Stainless Steel, Flanges</span> &amp; Exhaust Supplies
           </h1>
-          <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-            Stocking genuine <strong class="text-slate-900">SS304 &amp; SS316L</strong> pipes and exhaust tubing, CNC-flat turbo flanges (<strong class="text-slate-900">T25, T3, T4, T6 &amp; V-Bands</strong>), and AWS A5.9 <strong class="text-slate-900">TIG/MIG welding consumables</strong> for exhaust shops, motorsport builders, and industrial plants across Egypt.
+          <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            Genuine <strong class="text-slate-900">SS304 &amp; SS316L</strong> pipes, CNC-flat turbo flanges (<strong class="text-slate-900">T25, T3, T4, T6 &amp; V-Bands</strong>), stainless sheets, and <strong class="text-slate-900">TIG/MIG welding tools</strong> for exhaust shops and industrial buyers across Egypt.
           </p>
 
-          <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a href="https://wa.me/201158189240?text=Hello%20Steel%20Center%2C%20I%20need%20a%20price%20quote%20for%20stainless%20steel%20%2F%20flanges%20%2F%20welding%20supplies." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-md bg-emerald-600 px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-white shadow-md transition hover:bg-emerald-700">
-              <span>&#9993;</span> Request Quote on WhatsApp
+          <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <a href="https://wa.me/201158189240?text=Hello%20Steel%20Center%2C%20I%20need%20a%20price%20quote." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-md bg-emerald-600 px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-white shadow-md transition hover:bg-emerald-700">
+              Request Quote on WhatsApp
             </a>
-            <a href="#products" class="inline-flex items-center justify-center gap-2 rounded-md border border-slate-400 bg-white px-6 py-3.5 text-sm font-bold text-slate-800 transition hover:bg-slate-100">
-              Explore Catalog &darr;
+            <a href="#categories" class="inline-flex items-center justify-center gap-2 rounded-md border border-slate-400 bg-white px-6 py-3.5 text-sm font-bold text-slate-800 transition hover:bg-slate-100">
+              Browse Categories &darr;
             </a>
           </div>
-
-          <dl class="mt-10 grid grid-cols-2 gap-4 border-t border-slate-300 pt-6 sm:grid-cols-4">
-            <div>
-              <dt class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Stock Grades</dt>
-              <dd class="mt-0.5 font-display text-2xl font-extrabold text-slate-900">SS304 / 316L</dd>
-            </div>
-            <div>
-              <dt class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Flange Plate</dt>
-              <dd class="mt-0.5 font-display text-2xl font-extrabold text-slate-900">9.5–12.7 mm</dd>
-            </div>
-            <div>
-              <dt class="text-[11px] font-bold uppercase tracking-wider text-slate-500">V-Band Kits</dt>
-              <dd class="mt-0.5 font-display text-2xl font-extrabold text-slate-900">2.0" – 4.0"</dd>
-            </div>
-            <div>
-              <dt class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Service Temp</dt>
-              <dd class="mt-0.5 font-display text-2xl font-extrabold text-slate-900">Up to 870°C</dd>
-            </div>
-          </dl>
         </div>
 
         <div class="lg:col-span-5">
-          <div class="rounded-xl border border-slate-300 bg-white p-3 shadow-xl">
-            <div class="flex aspect-[4/3] w-full flex-col items-center justify-center rounded-lg border-2 border-dashed border-slate-300 bg-gradient-to-br from-slate-100 via-slate-200 to-slate-100 p-6 text-center">
-              <div class="mb-3 flex h-16 w-16 items-center justify-center rounded-full border border-slate-400 bg-white text-2xl font-bold text-slate-600 shadow-sm">
-                &#9881;
-              </div>
-              <span class="rounded bg-slate-800 px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest text-white">
-                Hero Image Slot (1200 &times; 900 px)
-              </span>
-              <p class="mt-3 max-w-xs text-xs leading-relaxed text-slate-600">
-                Place your high-resolution photo of polished SS304 mandrel bends, stacked SCH 10/40 pipes, and laser-cut T3/T4 turbo flanges here.
-              </p>
-              <p class="mt-2 text-[11px] font-medium text-slate-500">
-                Tip: Apply class <code class="rounded bg-white px-1 py-0.5 text-slate-800">logo-stainless</code> to shift your copper logo file to brushed steel.
-              </p>
-            </div>
-            <div class="mt-3 flex items-center justify-between rounded-lg bg-slate-900 px-4 py-2.5 text-white">
-              <div>
-                <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Order Desk &bull; Cairo</div>
-                <div class="text-sm font-bold">Wholesale &amp; Single-Piece Retail</div>
-              </div>
-              <span class="rounded border border-slate-600 bg-slate-800 px-2.5 py-1 text-[11px] font-bold text-emerald-400">IN STOCK</span>
+          <div class="rounded-xl border border-slate-300 bg-white p-3 shadow-lg">
+            <div id="hero-image-box" class="flex aspect-[4/3] w-full flex-col items-center justify-center rounded-lg border-2 border-dashed border-slate-300 bg-gradient-to-br from-slate-100 via-slate-200 to-slate-100 p-6 text-center overflow-hidden">
+              <div class="mb-2 flex h-14 w-14 items-center justify-center rounded-full border border-slate-400 bg-white text-xl font-bold text-slate-600">&#9881;</div>
+              <span class="rounded bg-slate-800 px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest text-white">Hero Image Slot</span>
+              <p class="mt-2 max-w-xs text-xs text-slate-600">Add your hero photo URL in the <code class="rounded bg-white px-1">IMAGES</code> config at the bottom of this file.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="products" class="border-b border-slate-300 bg-white py-16 lg:py-20">
+    <section id="categories" class="border-b border-slate-300 bg-white py-14 lg:py-20">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="max-w-3xl">
-          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sky-600">Industrial &amp; Automotive Inventory</p>
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sky-600">Main Product Categories</p>
           <h2 class="mt-1 font-display text-3xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-5xl">
-            Products Built for Exhaust Shops &amp; Fabricators
+            Explore Our Stock
           </h2>
-          <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-            This interactive catalog groups Steel Center’s core stock—austenitic stainless steel, seamless/welded exhaust pipes, CNC turbo flanges, and TIG welding tools. Use the category filters to narrow your search and click <strong>Quote This Item</strong> to pre-fill your WhatsApp inquiry.
+          <p class="mt-2 text-sm text-slate-600 sm:text-base">
+            Select a category below to view full product specifications, available sizes, and instant quote options.
           </p>
         </div>
 
-        <div class="mt-8 flex flex-wrap gap-2" role="tablist">
-          <button type="button" data-filter="all" class="filter-btn rounded-md border border-slate-900 bg-slate-900 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white transition">All Items</button>
-          <button type="button" data-filter="stainless" class="filter-btn rounded-md border border-slate-300 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wider text-slate-700 transition hover:bg-slate-200">Stainless Steel</button>
-          <button type="button" data-filter="pipes" class="filter-btn rounded-md border border-slate-300 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wider text-slate-700 transition hover:bg-slate-200">Pipes &amp; Tube</button>
-          <button type="button" data-filter="flanges" class="filter-btn rounded-md border border-slate-300 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wider text-slate-700 transition hover:bg-slate-200">Flanges</button>
-          <button type="button" data-filter="welding" class="filter-btn rounded-md border border-slate-300 bg-slate-50 px-4 py-2 text-xs font-bold uppercase tracking-wider text-slate-700 transition hover:bg-slate-200">Welding Tools</button>
-        </div>
-
-        <div id="product-grid" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          <article data-category="pipes stainless" class="product-card stainless-card flex flex-col overflow-hidden rounded-xl">
-            <div class="brushed-bg flex aspect-[16/9] items-center justify-center border-b border-slate-200 p-4 text-center">
+        <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <a href="pipes.html" class="stainless-card group flex flex-col overflow-hidden rounded-xl">
+            <div class="brushed-bg flex aspect-[16/10] items-center justify-center border-b border-slate-200 p-4 text-center">
               <div>
-                <div class="text-2xl font-bold text-slate-500">&#9678;</div>
-                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-600">Photo Slot &bull; SS304/316L Pipes</span>
+                <div class="text-3xl font-bold text-slate-600 transition group-hover:scale-110">&#9678;</div>
+                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-500">Pipes &amp; Tubing</span>
               </div>
             </div>
             <div class="flex flex-1 flex-col p-5">
-              <div class="mb-2 inline-block w-fit rounded bg-slate-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-700">ASTM A312 / A269</div>
-              <h3 class="font-display text-2xl font-bold uppercase tracking-wide text-slate-900">SS304 &amp; SS316L Pipes &amp; Tubing</h3>
-              <p class="mt-2 text-sm text-slate-600">Seamless and welded stainless tubing for performance downpipes, turbo headers, cat-back systems, and corrosive industrial lines.</p>
-              <dl class="mt-4 space-y-1.5 border-t border-slate-200 pt-3 text-xs">
-                <div class="flex justify-between"><dt class="text-slate-500">Schedules</dt><dd class="font-semibold text-slate-900">SCH 10S, 40S &amp; 16/14 BWG</dd></div>
-                <div class="flex justify-between"><dt class="text-slate-500">Sizes</dt><dd class="font-semibold text-slate-900">1.5" to 4.0" OD (Custom cuts)</dd></div>
-                <div class="flex justify-between"><dt class="text-slate-500">Finishes</dt><dd class="font-semibold text-slate-900">2B Mill, No. 4 Satin, Mirror</dd></div>
-              </dl>
-              <button type="button" data-product="SS304/SS316L Pipes & Exhaust Tubing (specify OD & SCH 10/40 or 16ga)" class="quote-btn btn-stainless mt-5 w-full rounded-md py-2.5 text-xs font-bold uppercase tracking-wider">Quote This Item</button>
+              <h3 class="font-display text-2xl font-bold uppercase text-slate-900">Pipes &amp; Exhaust Tube</h3>
+              <p class="mt-1.5 text-sm text-slate-600">SS304 &amp; SS316L seamless and welded pipes, SCH 10/40 &amp; exhaust tubing.</p>
+              <span class="mt-4 inline-flex items-center text-xs font-bold uppercase tracking-wider text-sky-700 group-hover:underline">View Category &rarr;</span>
             </div>
-          </article>
-
-          <article data-category="flanges" class="product-card stainless-card flex flex-col overflow-hidden rounded-xl">
-            <div class="brushed-bg flex aspect-[16/9] items-center justify-center border-b border-slate-200 p-4 text-center">
-              <div>
-                <div class="text-2xl font-bold text-slate-500">&#9635;</div>
-                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-600">Photo Slot &bull; Turbo Flanges</span>
-              </div>
-            </div>
-            <div class="flex flex-1 flex-col p-5">
-              <div class="mb-2 inline-block w-fit rounded bg-slate-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-700">CNC Flat &bull; 304 SS</div>
-              <h3 class="font-display text-2xl font-bold uppercase tracking-wide text-slate-900">Turbo Inlet &amp; Manifold Flanges</h3>
-              <p class="mt-2 text-sm text-slate-600">Heavy-gauge open and twin-scroll divided flanges engineered to stay dead flat during high-heat TIG welding without gasket blowouts.</p>
-              <dl class="mt-4 space-y-1.5 border-t border-slate-200 pt-3 text-xs">
-                <div class="flex justify-between"><dt class="text-slate-500">Patterns</dt><dd class="font-semibold text-slate-900">T25/T28, T3, T4, T6 &amp; Divided</dd></div>
-                <div class="flex justify-between"><dt class="text-slate-500">Thickness</dt><dd class="font-semibold text-slate-900">9.5–12.7 mm (3/8" – 1/2")</dd></div>
-                <div class="flex justify-between"><dt class="text-slate-500">Threads</dt><dd class="font-semibold text-slate-900">M8&times;1.25 / M10&times;1.5</dd></div>
-              </dl>
-              <button type="button" data-product="Turbo Flanges (T25 / T3 / T4 / T6 — undivided or divided twin-scroll)" class="quote-btn btn-stainless mt-5 w-full rounded-md py-2.5 text-xs font-bold uppercase tracking-wider">Quote This Item</button>
-            </div>
-          </article>
-
-          <article data-category="flanges pipes" class="product-card stainless-card flex flex-col overflow-hidden rounded-xl">
-            <div class="brushed-bg flex aspect-[16/9] items-center justify-center border-b border-slate-200 p-4 text-center">
-              <div>
-                <div class="text-2xl font-bold text-slate-500">&#9675;</div>
-                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-600">Photo Slot &bull; V-Band Kits</span>
-              </div>
-            </div>
-            <div class="flex flex-1 flex-col p-5">
-              <div class="mb-2 inline-block w-fit rounded bg-slate-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-700">Quick-Release Kit</div>
-              <h3 class="font-display text-2xl font-bold uppercase tracking-wide text-slate-900">304 SS V-Band Clamp Kits</h3>
-              <p class="mt-2 text-sm text-slate-600">Self-aligning male/female weld-on flanges paired with heavy-duty stainless clamps for leak-free downpipe and wastegate joints.</p>
-              <dl class="mt-4 space-y-1.5 border-t border-slate-200 pt-3 text-xs">
-                <div class="flex justify-between"><dt class="text-slate-500">Sizes</dt><dd class="font-semibold text-slate-900">2.0", 2.5", 3.0", 3.5", 4.0"</dd></div>
-                <div class="flex justify-between"><dt class="text-slate-500">Kit Includes</dt><dd class="font-semibold text-slate-900">2&times; CNC Flanges + 1&times; Clamp</dd></div>
-                <div class="flex justify-between"><dt class="text-slate-500">Latch Type</dt><dd class="font-semibold text-slate-900">T-Bolt / Quick-Release</dd></div>
-              </dl>
-              <button type="button" data-product="304 SS V-Band Clamp & Male/Female Flange Kits (2.0 to 4.0 inch)" class="quote-btn btn-stainless mt-5 w-full rounded-md py-2.5 text-xs font-bold uppercase tracking-wider">Quote This Item</button>
-            </div>
-          </article>
-
-          <article data-category="stainless flanges" class="product-card stainless-card flex flex-col overflow-hidden rounded-xl">
-            <div class="brushed-bg flex aspect-[16/9] items-center justify-center border-b border-slate-200 p-4 text-center">
-              <div>
-                <div class="text-2xl font-bold text-slate-500">&#9638;</div>
-                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-600">Photo Slot &bull; Sheets &amp; Plates</span>
-              </div>
-            </div>
-            <div class="flex flex-1 flex-col p-5">
-              <div class="mb-2 inline-block w-fit rounded bg-slate-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-700">Cut-to-Size Ready</div>
-              <h3 class="font-display text-2xl font-bold uppercase tracking-wide text-slate-900">Stainless Sheets, Bars &amp; Flanges</h3>
-              <p class="mt-2 text-sm text-slate-600">Raw stainless plates, round/square stock, and industrial pipe flanges ready for custom laser cutting, heat shielding, and fabrication.</p>
-              <dl class="mt-4 space-y-1.5 border-t border-slate-200 pt-3 text-xs">
-                <div class="flex justify-between"><dt class="text-slate-500">Alloys</dt><dd class="font-semibold text-slate-900">SS304, 304L, 316 &amp; 316L</dd></div>
-                <div class="flex justify-between"><dt class="text-slate-500">Format</dt><dd class="font-semibold text-slate-900">Full stock or custom cut</dd></div>
-              </dl>
-              <button type="button" data-product="Stainless Steel Sheets, Plates & Industrial Pipe Flanges (SS304/316L)" class="quote-btn btn-stainless mt-5 w-full rounded-md py-2.5 text-xs font-bold uppercase tracking-wider">Quote This Item</button>
-            </div>
-          </article>
-
-          <article data-category="welding" class="product-card stainless-card flex flex-col overflow-hidden rounded-xl">
-            <div class="brushed-bg flex aspect-[16/9] items-center justify-center border-b border-slate-200 p-4 text-center">
-              <div>
-                <div class="text-2xl font-bold text-slate-500">&#9889;</div>
-                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-600">Photo Slot &bull; Welding Machines</span>
-              </div>
-            </div>
-            <div class="flex flex-1 flex-col p-5">
-              <div class="mb-2 inline-block w-fit rounded bg-sky-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-sky-800">TIG / MIG Workshop</div>
-              <h3 class="font-display text-2xl font-bold uppercase tracking-wide text-slate-900">Welding Machines &amp; Argon Kits</h3>
-              <p class="mt-2 text-sm text-slate-600">Workshop-ready DCEN TIG welders, flowmeter regulators, large gas-lens cups (#7/#8), and back-purge accessories for clean root welds.</p>
-              <dl class="mt-4 space-y-1.5 border-t border-slate-200 pt-3 text-xs">
-                <div class="flex justify-between"><dt class="text-slate-500">Shielding</dt><dd class="font-semibold text-slate-900">100% Argon, 15–20 CFH</dd></div>
-                <div class="flex justify-between"><dt class="text-slate-500">Back Purge</dt><dd class="font-semibold text-slate-900">10–15 CFH prior to root pass</dd></div>
-              </dl>
-              <button type="button" data-product="TIG/MIG Welding Equipment, Gas Lens Cups & Argon Back-Purge Regulators" class="quote-btn btn-stainless mt-5 w-full rounded-md py-2.5 text-xs font-bold uppercase tracking-wider">Quote This Item</button>
-            </div>
-          </article>
-
-          <article data-category="welding stainless" class="product-card stainless-card flex flex-col overflow-hidden rounded-xl">
-            <div class="brushed-bg flex aspect-[16/9] items-center justify-center border-b border-slate-200 p-4 text-center">
-              <div>
-                <div class="text-2xl font-bold text-slate-500">&#10006;</div>
-                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-600">Photo Slot &bull; ER308L / ER316L Rods</span>
-              </div>
-            </div>
-            <div class="flex flex-1 flex-col p-5">
-              <div class="mb-2 inline-block w-fit rounded bg-slate-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-700">AWS A5.9 Certified</div>
-              <h3 class="font-display text-2xl font-bold uppercase tracking-wide text-slate-900">Filler Rods &amp; Finishing Tools</h3>
-              <p class="mt-2 text-sm text-slate-600">Low-carbon stainless TIG rods, tungsten electrodes, thin inox cutting discs, flap wheels, and stainless wire brushes.</p>
-              <dl class="mt-4 space-y-1.5 border-t border-slate-200 pt-3 text-xs">
-                <div class="flex justify-between"><dt class="text-slate-500">Grades</dt><dd class="font-semibold text-slate-900">ER308L, ER316L &amp; ER309L</dd></div>
-                <div class="flex justify-between"><dt class="text-slate-500">Diameters</dt><dd class="font-semibold text-slate-900">1/16", 3/32" &amp; 1/8"</dd></div>
-              </dl>
-              <button type="button" data-product="ER308L / ER316L / ER309L TIG Filler Rods & Stainless Abrasives" class="quote-btn btn-stainless mt-5 w-full rounded-md py-2.5 text-xs font-bold uppercase tracking-wider">Quote This Item</button>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="specs-dashboard" class="border-b border-slate-300 bg-slate-50 py-16 lg:py-20">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="max-w-3xl">
-          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sky-600">Workshop Reference Dashboard</p>
-          <h2 class="mt-1 font-display text-3xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-4xl">
-            Pipe Weight Chart &amp; Flange Bolt-Pattern Explorer
-          </h2>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600">
-            Verify nominal stainless pipe weights per meter before estimating project loads, and switch between turbo flange bolt patterns and AWS A5.9 welding consumables right from the shop floor.
-          </p>
-        </div>
-
-        <div class="mt-10 grid gap-8 lg:grid-cols-12">
-          <div class="rounded-xl border border-slate-300 bg-white p-6 shadow-sm lg:col-span-6">
-            <div class="mb-4 flex items-center justify-between gap-2">
-              <div>
-                <h3 class="font-display text-xl font-bold uppercase text-slate-900">Pipe Weight (kg/m) by Nominal Size</h3>
-                <p class="text-xs text-slate-500">Comparing light-wall exhaust tubing vs. SCH 10 &amp; SCH 40 pipes.</p>
-              </div>
-            </div>
-            <div class="chart-container">
-              <canvas id="pipeWeightChart"></canvas>
-            </div>
-          </div>
-
-          <div class="rounded-xl border border-slate-300 bg-white p-6 shadow-sm lg:col-span-6">
-            <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
-              <h3 class="font-display text-xl font-bold uppercase text-slate-900">Technical Spec Lookup</h3>
-              <div class="flex gap-1.5">
-                <button type="button" data-tab="flanges" class="spec-tab rounded bg-slate-900 px-3 py-1.5 text-xs font-bold text-white">Turbo Flanges</button>
-                <button type="button" data-tab="welding" class="spec-tab rounded bg-slate-100 px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-200">Welding Rods</button>
-              </div>
-            </div>
-
-            <div id="tab-flanges" class="overflow-x-auto">
-              <table class="w-full min-w-[440px] text-left text-xs sm:text-sm">
-                <thead class="border-b border-slate-200 bg-slate-50 text-[11px] uppercase tracking-wider text-slate-600">
-                  <tr>
-                    <th class="px-3 py-2.5 font-bold">Family</th>
-                    <th class="px-3 py-2.5 font-bold">Bolt Pattern</th>
-                    <th class="px-3 py-2.5 font-bold">Thread</th>
-                    <th class="px-3 py-2.5 font-bold">Port (mm)</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-slate-200 text-slate-700">
-                  <tr class="hover:bg-slate-50"><td class="px-3 py-2.5 font-bold text-slate-900">T25 / T28</td><td class="px-3 py-2.5">72.8 &times; 39.9 mm</td><td class="px-3 py-2.5">M8 &times; 1.25</td><td class="px-3 py-2.5">49.3 &times; 38.0</td></tr>
-                  <tr class="hover:bg-slate-50"><td class="px-3 py-2.5 font-bold text-slate-900">T3 (Open/Div)</td><td class="px-3 py-2.5">85.73 &times; 44.45 mm</td><td class="px-3 py-2.5">M10 &times; 1.5</td><td class="px-3 py-2.5">57.2 &times; 44.7</td></tr>
-                  <tr class="hover:bg-slate-50"><td class="px-3 py-2.5 font-bold text-slate-900">T4 (Open/Div)</td><td class="px-3 py-2.5">82.55 &times; 69.85 mm</td><td class="px-3 py-2.5">M10 &times; 1.5</td><td class="px-3 py-2.5">74.6 &times; 50.2</td></tr>
-                  <tr class="hover:bg-slate-50"><td class="px-3 py-2.5 font-bold text-slate-900">T6</td><td class="px-3 py-2.5">114.3 &times; 69.85 mm</td><td class="px-3 py-2.5">M10 &times; 1.5</td><td class="px-3 py-2.5">88.4 &times; 60.4</td></tr>
-                </tbody>
-              </table>
-              <p class="mt-3 text-xs text-slate-500">All manifold inlet flanges are recommended in 9.5–12.7 mm (3/8"–1/2") plate to resist heat warpage.</p>
-            </div>
-
-            <div id="tab-welding" class="hidden overflow-x-auto">
-              <table class="w-full min-w-[440px] text-left text-xs sm:text-sm">
-                <thead class="border-b border-slate-200 bg-slate-50 text-[11px] uppercase tracking-wider text-slate-600">
-                  <tr>
-                    <th class="px-3 py-2.5 font-bold">AWS A5.9</th>
-                    <th class="px-3 py-2.5 font-bold">Key Chemistry</th>
-                    <th class="px-3 py-2.5 font-bold">Best Application</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-slate-200 text-slate-700">
-                  <tr class="hover:bg-slate-50"><td class="px-3 py-2.5 font-bold text-slate-900">ER308L</td><td class="px-3 py-2.5">Low-C, Cr 20%, Ni 10%</td><td class="px-3 py-2.5">SS304 / 304L exhausts</td></tr>
-                  <tr class="hover:bg-slate-50"><td class="px-3 py-2.5 font-bold text-slate-900">ER316L</td><td class="px-3 py-2.5">Molybdenum-bearing</td><td class="px-3 py-2.5">SS316L / coastal &amp; chemical</td></tr>
-                  <tr class="hover:bg-slate-50"><td class="px-3 py-2.5 font-bold text-slate-900">ER309L</td><td class="px-3 py-2.5">High-alloy buffer</td><td class="px-3 py-2.5">Stainless to mild steel</td></tr>
-                </tbody>
-              </table>
-              <p class="mt-3 text-xs text-slate-500">Recommended TIG setup: 100% Argon at 15–20 CFH (DCEN) with 10–15 CFH internal back purge.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="why-us" class="border-b border-slate-300 bg-white py-16 lg:py-20">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="mx-auto max-w-2xl text-center">
-          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sky-600">Why Fabricators Trust Steel Center</p>
-          <h2 class="mt-1 font-display text-3xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-5xl">
-            Industrial Reliability. Zero Guesswork.
-          </h2>
-          <p class="mt-3 text-sm text-slate-600 sm:text-base">
-            When you are mid-build on a custom exhaust or plant shutdown, wrong alloy grades and warped flanges cost time. Here is what sets our Cairo supply desk apart.
-          </p>
-        </div>
-
-        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="stainless-card rounded-xl p-6">
-            <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-slate-900 text-lg text-white">&#9733;</div>
-            <h3 class="font-display text-xl font-bold uppercase text-slate-900">Rust-Proof True Grades</h3>
-            <p class="mt-2 text-sm text-slate-600">Genuine SS304/304L and SS316L alloy stock built for continuous heat up to 870°C and corrosive conditions.</p>
-          </div>
-          <div class="stainless-card rounded-xl p-6">
-            <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-slate-900 text-lg text-white">&#9986;</div>
-            <h3 class="font-display text-xl font-bold uppercase text-slate-900">Custom Sizing &amp; Cuts</h3>
-            <p class="mt-2 text-sm text-slate-600">Whether you need a single meter of 3" tube or a full SCH 40 bundle, we fulfill both retail and B2B orders.</p>
-          </div>
-          <div class="stainless-card rounded-xl p-6">
-            <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-slate-900 text-lg text-white">&#9874;</div>
-            <h3 class="font-display text-xl font-bold uppercase text-slate-900">Weld-Ready Fitment</h3>
-            <p class="mt-2 text-sm text-slate-600">Thick 9.5–12.7 mm turbo flanges and CNC-machined V-band lips resist warpage so welds seal cleanly.</p>
-          </div>
-          <div class="stainless-card rounded-xl p-6">
-            <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-slate-900 text-lg text-white">&#9951;</div>
-            <h3 class="font-display text-xl font-bold uppercase text-slate-900">Fast Cairo Dispatch</h3>
-            <p class="mt-2 text-sm text-slate-600">Direct WhatsApp quotes and rapid dispatch across El Sabtiya, El Harafeyeen, Nasr City, and governorates.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="brushed-bg py-16 lg:py-20">
-      <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-        <div class="lg:col-span-5">
-          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sky-600">Direct Sales Desk</p>
-          <h2 class="mt-1 font-display text-3xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-5xl">
-            Request a Fast Price Quote
-          </h2>
-          <p class="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
-            Send us your pipe diameters, wall thickness, flange pattern, or welding list. Our Cairo team responds rapidly via WhatsApp with live availability and pricing.
-          </p>
-
-          <a href="https://wa.me/201158189240?text=Hello%20Steel%20Center%2C%20I%20would%20like%20to%20request%20a%20price%20quote." target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-emerald-600 px-6 py-4 text-sm font-extrabold uppercase tracking-wider text-white shadow-md transition hover:bg-emerald-700 sm:w-auto">
-            Chat Now on WhatsApp &bull; 01158189240
           </a>
 
-          <div class="mt-8 space-y-3 border-t border-slate-300 pt-6 text-sm text-slate-700">
-            <div><strong class="text-slate-900">Phone / WhatsApp:</strong> <a href="tel:01158189240" class="hover:text-sky-600">01158189240</a></div>
-            <div><strong class="text-slate-900">Location:</strong> Steel Center — El Sabtiya Industrial District, Cairo, Egypt</div>
-          </div>
+          <a href="flanges.html" class="stainless-card group flex flex-col overflow-hidden rounded-xl">
+            <div class="brushed-bg flex aspect-[16/10] items-center justify-center border-b border-slate-200 p-4 text-center">
+              <div>
+                <div class="text-3xl font-bold text-slate-600 transition group-hover:scale-110">&#9635;</div>
+                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-500">Turbo Flanges</span>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="font-display text-2xl font-bold uppercase text-slate-900">Flanges &amp; V-Bands</h3>
+              <p class="mt-1.5 text-sm text-slate-600">CNC-flat T25, T3, T4, T6 turbo flanges and 2.0"–4.0" V-band clamp kits.</p>
+              <span class="mt-4 inline-flex items-center text-xs font-bold uppercase tracking-wider text-sky-700 group-hover:underline">View Category &rarr;</span>
+            </div>
+          </a>
 
-          <div class="mt-6 flex items-center gap-3">
-            <a href="https://www.facebook.com/profile.php?id=61598161614187" target="_blank" rel="noopener noreferrer" class="rounded-md border border-slate-400 bg-white px-4 py-2 text-xs font-bold uppercase tracking-wider text-slate-800 transition hover:bg-slate-900 hover:text-white">Facebook</a>
-            <a href="https://www.youtube.com/channel/UCxQ8FUwHwnTgNZtPHn5Gqew" target="_blank" rel="noopener noreferrer" class="rounded-md border border-slate-400 bg-white px-4 py-2 text-xs font-bold uppercase tracking-wider text-slate-800 transition hover:bg-slate-900 hover:text-white">YouTube</a>
-          </div>
+          <a href="stainless.html" class="stainless-card group flex flex-col overflow-hidden rounded-xl">
+            <div class="brushed-bg flex aspect-[16/10] items-center justify-center border-b border-slate-200 p-4 text-center">
+              <div>
+                <div class="text-3xl font-bold text-slate-600 transition group-hover:scale-110">&#9638;</div>
+                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-500">Stainless Steel</span>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="font-display text-2xl font-bold uppercase text-slate-900">Sheets, Plates &amp; Bars</h3>
+              <p class="mt-1.5 text-sm text-slate-600">Raw SS304 &amp; SS316L sheets, plates, round bars, and custom cuts.</p>
+              <span class="mt-4 inline-flex items-center text-xs font-bold uppercase tracking-wider text-sky-700 group-hover:underline">View Category &rarr;</span>
+            </div>
+          </a>
+
+          <a href="welding.html" class="stainless-card group flex flex-col overflow-hidden rounded-xl">
+            <div class="brushed-bg flex aspect-[16/10] items-center justify-center border-b border-slate-200 p-4 text-center">
+              <div>
+                <div class="text-3xl font-bold text-slate-600 transition group-hover:scale-110">&#9889;</div>
+                <span class="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-500">Welding Tools</span>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="font-display text-2xl font-bold uppercase text-slate-900">Welding &amp; Tools</h3>
+              <p class="mt-1.5 text-sm text-slate-600">TIG/MIG welders, ER308L/ER316L filler rods, gas lenses &amp; cutting discs.</p>
+              <span class="mt-4 inline-flex items-center text-xs font-bold uppercase tracking-wider text-sky-700 group-hover:underline">View Category &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="brushed-bg py-14 lg:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sky-600">Why Choose Steel Center</p>
+          <h2 class="mt-1 font-display text-3xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-4xl">
+            Industrial Reliability. Fast Cairo Dispatch.
+          </h2>
         </div>
 
-        <div class="lg:col-span-7">
-          <form id="quote-form" class="rounded-xl border border-slate-300 bg-white p-6 shadow-lg sm:p-8">
-            <h3 class="font-display text-2xl font-bold uppercase text-slate-900">Send Your Inquiry to Steel Center</h3>
-            <p class="mt-1 text-xs text-slate-500">Submitting formats your inquiry and opens WhatsApp directly to <strong>01158189240</strong>.</p>
-
-            <div class="mt-6 grid gap-5 sm:grid-cols-2">
-              <div>
-                <label for="customer-name" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-slate-700">Your Name / Workshop</label>
-                <input id="customer-name" type="text" required placeholder="e.g., Ahmed Hassan" class="w-full rounded-md border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-900 focus:border-sky-500 focus:bg-white focus:outline-none" />
-              </div>
-              <div>
-                <label for="customer-phone" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-slate-700">Phone / WhatsApp</label>
-                <input id="customer-phone" type="tel" required placeholder="e.g., 01158189240" class="w-full rounded-md border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-900 focus:border-sky-500 focus:bg-white focus:outline-none" />
-              </div>
-            </div>
-
-            <div class="mt-5">
-              <label for="customer-message" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-slate-700">Message / Items &amp; Sizes Needed</label>
-              <textarea id="customer-message" rows="4" required placeholder="List alloy grade (SS304/316L), pipe OD & thickness, turbo flange type, or welding rods..." class="w-full rounded-md border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-900 focus:border-sky-500 focus:bg-white focus:outline-none"></textarea>
-            </div>
-
-            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-              <button type="submit" class="btn-stainless rounded-md px-7 py-3.5 text-sm font-extrabold uppercase tracking-wider">Send Quote via WhatsApp &rarr;</button>
-              <span class="text-xs text-slate-500">Direct line: <strong class="text-slate-800">01158189240</strong></span>
-            </div>
-            <p id="form-feedback" class="mt-4 hidden rounded-md border border-emerald-300 bg-emerald-50 px-4 py-2 text-xs font-semibold text-emerald-700"></p>
-          </form>
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="stainless-card rounded-xl p-5">
+            <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-slate-900 text-lg text-white">&#9733;</div>
+            <h3 class="font-display text-xl font-bold uppercase text-slate-900">Rust-Proof True Grades</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Genuine SS304/304L and SS316L alloy stock built for high heat and corrosion resistance.</p>
+          </div>
+          <div class="stainless-card rounded-xl p-5">
+            <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-slate-900 text-lg text-white">&#9986;</div>
+            <h3 class="font-display text-xl font-bold uppercase text-slate-900">Custom Sizing</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Single-piece retail cuts or full B2B bundles cut to your exact workshop specs.</p>
+          </div>
+          <div class="stainless-card rounded-xl p-5">
+            <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-slate-900 text-lg text-white">&#9874;</div>
+            <h3 class="font-display text-xl font-bold uppercase text-slate-900">Weld-Ready Fitment</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Thick 9.5–12.7 mm turbo flanges and CNC V-band lips resist warpage during welding.</p>
+          </div>
+          <div class="stainless-card rounded-xl p-5">
+            <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-slate-900 text-lg text-white">&#9951;</div>
+            <h3 class="font-display text-xl font-bold uppercase text-slate-900">Fast Delivery</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Rapid dispatch across Cairo and Egypt’s governorates with direct WhatsApp quotes.</p>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-slate-300 bg-slate-900 py-8 text-xs text-slate-400">
+  <footer class="footer-safe-pad border-t border-slate-300 bg-slate-900 pt-8 text-xs text-slate-400">
     <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
       <div class="font-display text-base font-extrabold tracking-widest text-white">STEEL CENTER &bull; CAIRO</div>
       <div class="flex flex-wrap items-center justify-center gap-5">
-        <a href="#products" class="hover:text-white">Products</a>
-        <a href="#specs-dashboard" class="hover:text-white">Specs</a>
+        <a href="index.html" class="hover:text-white">Home</a>
+        <a href="contact.html" class="hover:text-white">Contact Us</a>
         <a href="https://www.facebook.com/profile.php?id=61598161614187" target="_blank" rel="noopener noreferrer" class="hover:text-white">Facebook</a>
         <a href="https://www.youtube.com/channel/UCxQ8FUwHwnTgNZtPHn5Gqew" target="_blank" rel="noopener noreferrer" class="hover:text-white">YouTube</a>
         <a href="https://wa.me/201158189240" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-400 hover:underline">WhatsApp: 01158189240</a>
@@ -467,118 +218,29 @@
     </div>
   </footer>
 
+  <a href="https://wa.me/201158189240?text=Hello%20Steel%20Center%2C%20I%20would%20like%20a%20price%20quote." target="_blank" rel="noopener noreferrer" class="floating-wa fixed z-40 inline-flex items-center gap-2 rounded-full bg-emerald-600 px-4 py-3 text-xs font-bold text-white shadow-lg transition hover:bg-emerald-700 md:hidden" aria-label="Chat on WhatsApp">
+    &#9993; WhatsApp Quote
+  </a>
+
   <script>
-    const STEEL_CENTER_WA = "201158189240";
+    const IMAGES = {
+      logo: "",
+      hero: ""
+    };
+
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    if (IMAGES.logo) {
+      document.getElementById("site-logo").innerHTML = `<img src="${IMAGES.logo}" alt="Steel Center Logo" class="logo-stainless h-full w-full object-cover" />`;
+    }
+    if (IMAGES.hero) {
+      document.getElementById("hero-image-box").innerHTML = `<img src="${IMAGES.hero}" alt="Stainless Steel Pipes and Turbo Flanges" class="h-full w-full rounded-md object-cover" />`;
+    }
 
     const menuBtn = document.getElementById("mobile-menu-btn");
     const mobileMenu = document.getElementById("mobile-menu");
     menuBtn.addEventListener("click", () => {
       mobileMenu.classList.toggle("hidden");
-    });
-    document.querySelectorAll(".mobile-link").forEach((link) => {
-      link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
-    });
-
-    const filterButtons = document.querySelectorAll(".filter-btn");
-    const productCards = document.querySelectorAll(".product-card");
-    filterButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const filter = btn.dataset.filter;
-        filterButtons.forEach((b) => {
-          b.classList.remove("border-slate-900", "bg-slate-900", "text-white");
-          b.classList.add("border-slate-300", "bg-slate-50", "text-slate-700");
-        });
-        btn.classList.add("border-slate-900", "bg-slate-900", "text-white");
-        btn.classList.remove("border-slate-300", "bg-slate-50", "text-slate-700");
-        productCards.forEach((card) => {
-          const cats = card.dataset.category.split(" ");
-          card.classList.toggle("hidden", filter !== "all" && !cats.includes(filter));
-        });
-      });
-    });
-
-    document.querySelectorAll(".quote-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const msgBox = document.getElementById("customer-message");
-        msgBox.value = `Hello Steel Center, please quote:\n- ${btn.dataset.product}\nQuantity / Dimensions: `;
-        document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
-        setTimeout(() => msgBox.focus(), 400);
-      });
-    });
-
-    document.querySelectorAll(".spec-tab").forEach((tab) => {
-      tab.addEventListener("click", () => {
-        const target = tab.dataset.tab;
-        document.querySelectorAll(".spec-tab").forEach((t) => {
-          t.classList.remove("bg-slate-900", "text-white");
-          t.classList.add("bg-slate-100", "text-slate-700");
-        });
-        tab.classList.add("bg-slate-900", "text-white");
-        tab.classList.remove("bg-slate-100", "text-slate-700");
-        document.getElementById("tab-flanges").classList.toggle("hidden", target !== "flanges");
-        document.getElementById("tab-welding").classList.toggle("hidden", target !== "welding");
-      });
-    });
-
-    document.getElementById("quote-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const name = document.getElementById("customer-name").value.trim();
-      const phone = document.getElementById("customer-phone").value.trim();
-      const message = document.getElementById("customer-message").value.trim();
-      const waText = `Hello Steel Center, I'd like a quote:\nName / Shop: ${name}\nPhone: ${phone}\nDetails: ${message}`;
-      const feedback = document.getElementById("form-feedback");
-      feedback.textContent = "Opening WhatsApp with your quote request...";
-      feedback.classList.remove("hidden");
-      window.open(`https://wa.me/${STEEL_CENTER_WA}?text=${encodeURIComponent(waText)}`, "_blank", "noopener,noreferrer");
-    });
-
-    const ctx = document.getElementById("pipeWeightChart").getContext("2d");
-    new Chart(ctx, {
-      type: "bar",
-      data: {
-        labels: ["1.5\" Exhaust Tube", "2.0\" NPS Pipe", "3.0\" NPS Pipe", "4.0\" NPS Pipe"],
-        datasets: [
-          {
-            label: "SCH 10 / Light (kg/m)",
-            data: [1.42, 3.96, 6.50, 8.42],
-            backgroundColor: "#64748b",
-            borderRadius: 4
-          },
-          {
-            label: "SCH 40 Heavy (kg/m)",
-            data: [1.48, 5.44, 11.30, 16.07],
-            backgroundColor: "#0f172a",
-            borderRadius: 4
-          }
-        ]
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: {
-          legend: {
-            position: "bottom",
-            labels: { boxWidth: 12, font: { family: "Inter", size: 11 } }
-          },
-          tooltip: {
-            callbacks: {
-              label: (context) => `${context.dataset.label}: ${context.parsed.y} kg/m`
-            }
-          }
-        },
-        scales: {
-          y: {
-            beginAtZero: true,
-            title: { display: true, text: "Weight (kg/m)", font: { size: 11 } },
-            grid: { color: "#e2e8f0" }
-          },
-          x: {
-            grid: { display: false },
-            ticks: { font: { size: 11 } }
-          }
-        }
-      }
     });
   </script>
 </body>
