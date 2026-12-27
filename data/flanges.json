@@ -1,1 +1,99 @@
+<script>
+  (() => {
+    const grid = document.getElementById("flanges-grid");
+    const search = document.getElementById("flange-search");
+    const filters = document.getElementById("flange-filters");
+    if (!grid) return;
 
+    const WHATSAPP_BASE = "https://wa.me/201158189240?text=";
+    const FALLBACK_IMG = "img/flange.jpeg";
+
+    // Add an `img` URL (local `img/...` or `https://...`) to each entry
+    const catalog = [
+      { sku: "FL-T25-4B", name: "T25 4-Bolt Turbo Flange", group: "turbo", spec: "SS304 · 10mm CNC", img: "img/flange.jpeg" },
+      { sku: "VB-300-SS", name: "3.0\" V-Band Clamp & Flanges", group: "vband", spec: "SS304 · Quick Release", img: "https://example.com/images/vband-300.jpg" },
+    ];
+
+    const groups = [
+      { key: "turbo", label: "Turbo Flange", specs: ["SS304 · 10mm CNC", "SS316L · 12mm CNC", "Mild Steel · 12.7mm"] },
+      { key: "vband", label: "V-Band Kit", specs: ["SS304 · Male/Female", "SS316L · Clamp Assembly", "Heavy Duty · Exhaust"] },
+      { key: "exhaust", label: "Exhaust Flange", specs: ["2-Bolt · Laser Cut", "3-Bolt · Collector", "MLS Gasket Ready"] },
+    ];
+
+    const items = Array.from({ length: 50 }, (_, i) => {
+      if (catalog[i]) return catalog[i];
+      const g = groups[i % groups.length];
+      const size = (2.0 + (i % 7) * 0.5).toFixed(1);
+      return {
+        sku: `SC-${g.key.toUpperCase()}-${String(i + 1).padStart(2, "0")}`,
+        name: `${size}" ${g.label} #${i + 1}`,
+        group: g.key,
+        spec: g.specs[i % g.specs.length],
+        img: FALLBACK_IMG,
+      };
+    });
+
+    function safeImgUrl(url) {
+      if (!url) return FALLBACK_IMG;
+      const trimmed = String(url).trim();
+      if (trimmed.startsWith("img/") || trimmed.startsWith("./img/") || trimmed.startsWith("/img/")) {
+        return trimmed;
+      }
+      try {
+        const parsed = new URL(trimmed);
+        return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : FALLBACK_IMG;
+      } catch {
+        return FALLBACK_IMG;
+      }
+    }
+
+    function escapeAttr(val) {
+      return String(val).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+    }
+
+    let activeGroup = "all";
+
+    function render() {
+      const q = (search?.value || "").trim().toLowerCase();
+      const filtered = items.filter((item) => {
+        const matchGroup = activeGroup === "all" || item.group === activeGroup;
+        const matchQuery = !q || `${item.sku} ${item.name} ${item.spec}`.toLowerCase().includes(q);
+        return matchGroup && matchQuery;
+      });
+
+      grid.innerHTML = filtered.map((item) => {
+        const imgUrl = escapeAttr(safeImgUrl(item.img));
+        const msg = encodeURIComponent(`Hello Steel Center, quote for ${item.sku} (${item.name})`);
+        return `
+          <a href="${WHATSAPP_BASE}${msg}" target="_blank" rel="noopener noreferrer" class="stainless-card group flex flex-col overflow-hidden rounded-xl">
+            <div class="aspect-[16/10] overflow-hidden border-b border-slate-200 bg-black">
+              <img src="${imgUrl}" alt="${escapeAttr(item.name)}" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';" />
+            </div>
+            <div class="flex flex-1 flex-col p-4">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">${escapeAttr(item.sku)}</span>
+              <h3 class="mt-1 font-display text-lg font-bold uppercase text-slate-900">${escapeAttr(item.name)}</h3>
+              <p class="mt-1 text-xs text-slate-600">${escapeAttr(item.spec)}</p>
+              <span class="mt-auto pt-3 text-xs font-bold uppercase tracking-wider text-sky-700 group-hover:underline">Request Quote &rarr;</span>
+            </div>
+          </a>
+        `;
+      }).join("");
+    }
+
+    filters?.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-filter]");
+      if (!btn) return;
+      activeGroup = btn.dataset.filter;
+      filters.querySelectorAll("button[data-filter]").forEach((b) => {
+        const active = b === btn;
+        b.className = active
+          ? "rounded-md bg-slate-900 px-3 py-1.5 text-xs font-bold uppercase text-white"
+          : "rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700";
+      });
+      render();
+    });
+
+    search?.addEventListener("input", render);
+    render();
+  })();
+</script>
