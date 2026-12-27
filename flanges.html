@@ -10,13 +10,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="antialiased">
+<body class="antialiased selection:bg-sky-200 selection:text-slate-900">
 
   <header class="sticky top-0 z-50 border-b border-slate-300 bg-white/95 backdrop-blur-md">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-      <a href="index.html" class="flex items-center gap-3">
-        <div class="flex h-11 w-11 items-center justify-center rounded-lg border-2 border-slate-400 bg-gradient-to-br from-slate-100 via-slate-300 to-slate-500">
-          <span class="font-display text-2xl font-extrabold text-slate-900">S</span>
+      <a href="index.html" class="flex items-center gap-3 focus:outline-none">
+        <div id="site-logo" class="flex h-11 w-11 items-center justify-center overflow-hidden rounded-lg border border-slate-300 bg-black">
+          <img src="img/logo.jpg" alt="Steel Center logo" class="h-full w-full object-cover" />
         </div>
         <div class="leading-none">
           <div class="font-display text-2xl font-extrabold tracking-[0.14em] text-slate-900">STEEL</div>
@@ -41,32 +41,23 @@
       <h1 class="mt-3 font-display text-4xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-5xl">Turbo Flanges &amp; V-Band Clamp Kits</h1>
       <p class="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">CNC-flat 304 SS flanges built to resist warping under high-heat TIG welding and extreme exhaust pressure.</p>
 
-      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <article class="stainless-card flex flex-col overflow-hidden rounded-xl">
-          <div class="brushed-bg flex aspect-[16/9] items-center justify-center border-b border-slate-200 text-xs font-bold uppercase tracking-widest text-slate-500">Photo Slot &bull; T25 / T3 / T4 / T6</div>
-          <div class="flex flex-1 flex-col p-5">
-            <h2 class="font-display text-2xl font-bold uppercase text-slate-900">Turbo Inlet Flanges</h2>
-            <p class="mt-1.5 text-sm text-slate-600">Open and twin-scroll divided flanges in 9.5–12.7 mm (3/8"–1/2") plate.</p>
-            <dl class="mt-4 space-y-1 border-t border-slate-200 pt-3 text-xs">
-              <div class="flex justify-between"><dt class="text-slate-500">Patterns</dt><dd class="font-semibold text-slate-900">T25/T28, T3, T4, T6</dd></div>
-              <div class="flex justify-between"><dt class="text-slate-500">Threads</dt><dd class="font-semibold text-slate-900">M8&times;1.25 / M10&times;1.5</dd></div>
-            </dl>
-            <a href="https://wa.me/201158189240?text=Quote%20request%3A%20Turbo%20Inlet%20Flanges%20(T25%2FT3%2FT4%2FT6)" target="_blank" rel="noopener noreferrer" class="btn-stainless mt-5 rounded-md py-2.5 text-center text-xs font-bold uppercase tracking-wider">Quote on WhatsApp</a>
-          </div>
-        </article>
+      <div class="mt-8 flex flex-wrap items-center justify-between gap-3">
+        <div id="flange-filters" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="rounded-md bg-slate-900 px-3 py-1.5 text-xs font-bold uppercase text-white">All</button>
+          <button type="button" data-filter="turbo" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50">Turbo Flanges</button>
+          <button type="button" data-filter="vband" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50">V-Band Kits</button>
+          <button type="button" data-filter="exhaust" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50">Exhaust &amp; Gaskets</button>
+        </div>
+        <input id="flange-search" type="search" placeholder="Search SKU, T3, 3.0 in, SS304..." class="w-full rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-900 focus:border-slate-900 focus:outline-none sm:w-64" />
+      </div>
 
-        <article class="stainless-card flex flex-col overflow-hidden rounded-xl">
-          <div class="brushed-bg flex aspect-[16/9] items-center justify-center border-b border-slate-200 text-xs font-bold uppercase tracking-widest text-slate-500">Photo Slot &bull; V-Band Kits</div>
-          <div class="flex flex-1 flex-col p-5">
-            <h2 class="font-display text-2xl font-bold uppercase text-slate-900">304 SS V-Band Clamp Kits</h2>
-            <p class="mt-1.5 text-sm text-slate-600">Self-aligning male/female weld-on flanges paired with heavy-duty stainless clamps.</p>
-            <dl class="mt-4 space-y-1 border-t border-slate-200 pt-3 text-xs">
-              <div class="flex justify-between"><dt class="text-slate-500">Sizes</dt><dd class="font-semibold text-slate-900">2.0", 2.5", 3.0", 3.5", 4.0"</dd></div>
-              <div class="flex justify-between"><dt class="text-slate-500">Latch</dt><dd class="font-semibold text-slate-900">T-Bolt Quick Release</dd></div>
-            </dl>
-            <a href="https://wa.me/201158189240?text=Quote%20request%3A%20V-Band%20Clamp%20Kits" target="_blank" rel="noopener noreferrer" class="btn-stainless mt-5 rounded-md py-2.5 text-center text-xs font-bold uppercase tracking-wider">Quote on WhatsApp</a>
-          </div>
-        </article>
+      <div id="flanges-grid" class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <p class="col-span-full text-sm text-slate-500">Loading flange catalog...</p>
+      </div>
+
+      <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+        <span id="flanges-count" class="text-xs font-medium text-slate-600"></span>
+        <button id="flanges-more" type="button" class="btn-stainless hidden rounded-md px-5 py-2.5 text-xs font-bold uppercase tracking-wider">Show More</button>
       </div>
     </div>
   </main>
@@ -81,5 +72,158 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (() => {
+      const grid = document.getElementById("flanges-grid");
+      const search = document.getElementById("flange-search");
+      const filters = document.getElementById("flange-filters");
+      const moreBtn = document.getElementById("flanges-more");
+      const countEl = document.getElementById("flanges-count");
+      if (!grid) return;
+
+      const WHATSAPP_BASE = "https://wa.me/201158189240?text=";
+      const FALLBACK_IMG = "img/flange.jpeg";
+      const PAGE_SIZE = 16;
+
+      const SEED_ITEMS = [
+        { sku: "FL-T25-4B", name: "T25 / T28 4-Bolt Inlet Flange", group: "turbo", spec: "SS304 · 10mm CNC · M8×1.25", img: "img/flange.jpeg" },
+        { sku: "VB-300-SS", name: "3.0\" V-Band Clamp & Flanges", group: "vband", spec: "SS304 · Male/Female · T-Bolt", img: "img/flange.jpeg" },
+      ];
+
+      function buildFallbackCatalog(count = 50) {
+        const groups = [
+          { key: "turbo", label: "Turbo Flange", specs: ["SS304 · 9.5mm CNC", "SS304 · 12.7mm Twin-Scroll", "SS316L · M10×1.5"] },
+          { key: "vband", label: "V-Band Kit", specs: ["SS304 · Quick Release", "SS316L · Heavy Duty", "Male/Female Weld Set"] },
+          { key: "exhaust", label: "Exhaust Flange", specs: ["2-Bolt · Laser Cut", "3-Bolt · Collector", "MLS Gasket Compatible"] },
+        ];
+        return Array.from({ length: count }, (_, i) => {
+          if (SEED_ITEMS[i]) return SEED_ITEMS[i];
+          const g = groups[i % groups.length];
+          const size = (2.0 + (i % 7) * 0.5).toFixed(1);
+          return {
+            sku: `SC-${g.key.toUpperCase()}-${String(i + 1).padStart(2, "0")}`,
+            name: `${size}" ${g.label} #${i + 1}`,
+            group: g.key,
+            spec: g.specs[i % g.specs.length],
+            img: FALLBACK_IMG,
+          };
+        });
+      }
+
+      let catalog = [];
+      let activeGroup = "all";
+      let visibleCount = PAGE_SIZE;
+
+      function safeImgUrl(url) {
+        if (!url) return FALLBACK_IMG;
+        const trimmed = String(url).trim();
+        if (trimmed.startsWith("img/") || trimmed.startsWith("./img/") || trimmed.startsWith("/img/")) {
+          return trimmed;
+        }
+        try {
+          const parsed = new URL(trimmed);
+          return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : FALLBACK_IMG;
+        } catch {
+          return FALLBACK_IMG;
+        }
+      }
+
+      function escapeHtml(val) {
+        return String(val ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/"/g, "&quot;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function getFilteredItems() {
+        const q = (search?.value || "").trim().toLowerCase();
+        return catalog.filter((item) => {
+          const matchGroup = activeGroup === "all" || item.group === activeGroup;
+          const matchQuery = !q || `${item.sku} ${item.name} ${item.spec}`.toLowerCase().includes(q);
+          return matchGroup && matchQuery;
+        });
+      }
+
+      function render() {
+        const filtered = getFilteredItems();
+        const slice = filtered.slice(0, visibleCount);
+
+        if (!slice.length) {
+          grid.innerHTML = `<p class="col-span-full text-sm text-slate-500">No matching flanges found.</p>`;
+        } else {
+          grid.innerHTML = slice.map((item) => {
+            const imgUrl = escapeHtml(safeImgUrl(item.img));
+            const sku = escapeHtml(item.sku || "");
+            const name = escapeHtml(item.name || "Flange Item");
+            const spec = escapeHtml(item.spec || "");
+            const msg = encodeURIComponent(`Quote request: ${item.sku} - ${item.name}`);
+
+            return `
+              <article class="stainless-card group flex flex-col overflow-hidden rounded-xl">
+                <div class="aspect-[16/10] overflow-hidden border-b border-slate-200 bg-black">
+                  <img src="${imgUrl}" alt="${name}" width="800" height="500" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';" />
+                </div>
+                <div class="flex flex-1 flex-col p-4">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">${sku}</span>
+                  <h2 class="mt-1 font-display text-xl font-bold uppercase text-slate-900">${name}</h2>
+                  <p class="mt-1 text-xs text-slate-600">${spec}</p>
+                  <a href="${WHATSAPP_BASE}${msg}" target="_blank" rel="noopener noreferrer" class="btn-stainless mt-4 rounded-md py-2 text-center text-xs font-bold uppercase tracking-wider">Quote on WhatsApp</a>
+                </div>
+              </article>
+            `;
+          }).join("");
+        }
+
+        if (countEl) {
+          countEl.textContent = filtered.length
+            ? `Showing ${slice.length} of ${filtered.length} items`
+            : "0 items";
+        }
+        if (moreBtn) {
+          moreBtn.classList.toggle("hidden", slice.length >= filtered.length);
+        }
+      }
+
+      filters?.addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-filter]");
+        if (!btn) return;
+        activeGroup = btn.dataset.filter;
+        visibleCount = PAGE_SIZE;
+        filters.querySelectorAll("button[data-filter]").forEach((b) => {
+          const active = b === btn;
+          b.className = active
+            ? "rounded-md bg-slate-900 px-3 py-1.5 text-xs font-bold uppercase text-white"
+            : "rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50";
+        });
+        render();
+      });
+
+      search?.addEventListener("input", () => {
+        visibleCount = PAGE_SIZE;
+        render();
+      });
+
+      moreBtn?.addEventListener("click", () => {
+        visibleCount += PAGE_SIZE;
+        render();
+      });
+
+      fetch("data/flanges.json", { cache: "no-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((data) => {
+          catalog = Array.isArray(data) && data.length ? data : buildFallbackCatalog(50);
+          render();
+        })
+        .catch(() => {
+          catalog = buildFallbackCatalog(50);
+          render();
+        });
+    })();
+  </script>
 </body>
 </html>
