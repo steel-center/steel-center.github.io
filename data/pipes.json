@@ -1,1 +1,18 @@
-
+[
+  { "code": "1", "sku": "FL-AR-GIULIA-20T", "name": "Alfa Romeo Giulia 2.0 Turbo Exhaust Flange", "group": "turbo", "spec": "ALFA ROMEO GIULIA · 2.0 Turbo Exhaust", "img": "img/1.jpg" },
+  { "code": "2", "sku": "FL-OPEL-INS-A", "name": "Opel Insignia A Exhaust Flange", "group": "exhaust", "spec": "OPEL INSIGNIA A · Exhaust Fitment", "img": "img/2.jpg" },
+  { "code": "3", "sku": "FL-AUDI-20T", "name": "Audi 2.0 Turbo Exhaust Flange", "group": "turbo", "spec": "AUDI · 2.0 Turbo Exhaust (PDF #3)", "img": "img/3.jpg" },
+  { "code": "3", "sku": "FL-OPEL-INS-LOW", "name": "Opel Insignia A Lower Exhaust Flange", "group": "exhaust", "spec": "OPEL INSIGNIA A · Lower Exhaust (PDF #3)", "img": "img/3.jpg" },
+  { "code": "4", "sku": "FL-VW-TFSI-TSI", "name": "VW TFSI/TSI 2.0 Turbo Exhaust Flange", "group": "turbo", "spec": "VW TFSI/TSI · 2.0 Turbo Exhaust", "img": "img/4.jpg" },
+  { "code": "5", "sku": "FL-UNI-2IN", "name": "Universal Flange 2 Inch", "group": "universal", "spec": "UNIVERSAL FLANGE · 2 Inch", "img": "img/5.jpg" },
+  { "code": "6", "sku": "FL-UNI-3IN", "name": "Universal Flange 3 Inch", "group": "universal", "spec": "UNIVERSAL FLANGE · 3 Inch", "img": "img/6.jpg" },
+  { "code": "7", "sku": "FL-UNI-25IN", "name": "Universal Flange 2.5 Inch", "group": "universal", "spec": "UNIVERSAL FLANGE · 2.5 Inch", "img": "img/7.jpg" },
+  { "code": "8", "sku": "FL-AR-GIULIA-LOW", "name": "Alfa Romeo Giulia Lower Flange", "group": "exhaust", "spec": "ALFA ROMEO GIULIA · Lower Flange", "img": "img/8.jpg" },
+  { "code": "9", "sku": "FL-MB-CGI1800", "name": "Mercedes-Benz CGI 1800 Turbo Flange", "group": "turbo", "spec": "MERCEDES-BENZ · CGI 1800 Turbo", "img": "img/9.jpg" },
+  { "code": "10", "sku": "FL-OPEL-INS-2000T", "name": "Opel Insignia A 2000 Turbo Flange", "group": "turbo", "spec": "OPEL INSIGNIA A · 2000 Turbo", "img": "img/10.jpg" },
+  { "code": "11", "sku": "FL-HONDA-CIVIC-15T-LOW", "name": "Honda Civic 1500 Turbo Lower Flange", "group": "exhaust", "spec": "HONDA CIVIC · 1500 Turbo Lower", "img": "img/11.jpg" },
+  { "code": "12", "sku": "FL-HONDA-CIVIC-15T", "name": "Honda Civic 1500 Turbo Flange", "group": "turbo", "spec": "HONDA CIVIC · 1500 Turbo", "img": "img/12.jpg" },
+  { "code": "13", "sku": "FL-MINI-16T", "name": "Mini Cooper 1600 Turbo Flange", "group": "turbo", "spec": "MINI COOPER · 1600 Turbo", "img": "img/13.jpg" },
+  { "code": "14", "sku": "FL-SEAT-16NA", "name": "Seat Ibiza / Leon 1600 NA Flange", "group": "exhaust", "spec": "SEAT IBIZA / LEON · 1600 NA", "img": "img/14.jpg" },
+  { "code": "15", "sku": "FL-OPEL-ASTRA-14T", "name": "Opel Astra 1400 Turbo Flange", "group": "turbo", "spec": "OPEL ASTRA · 1400 Turbo", "img": "img/15.jpg" }
+]
