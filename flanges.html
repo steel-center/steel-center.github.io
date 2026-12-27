@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Turbo Flanges &amp; V-Band Clamp Kits | Steel Center Cairo</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)" />
+  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin />
+  <link href="[https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap](https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap)" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="antialiased selection:bg-sky-200 selection:text-slate-900">
@@ -52,9 +52,7 @@
         <input id="flange-search" type="search" placeholder="Search code, SKU, Giulia, Universal, SS304..." class="w-full rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-900 focus:border-slate-900 focus:outline-none sm:w-72" />
       </div>
 
-      <div id="flanges-grid" class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        <p class="col-span-full text-sm text-slate-500">Loading flange catalog...</p>
-      </div>
+      <div id="flanges-grid" class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
 
       <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
         <span id="flanges-count" class="text-xs font-medium text-slate-600"></span>
@@ -69,7 +67,7 @@
       <div class="flex flex-wrap items-center justify-center gap-5">
         <a href="index.html" class="hover:text-white">Home</a>
         <a href="contact.html" class="hover:text-white">Contact Us</a>
-        <a href="https://wa.me/201158189240" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-400">WhatsApp: 01158189240</a>
+        <a href="[https://wa.me/201158189240](https://wa.me/201158189240)" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-400">WhatsApp: 01158189240</a>
       </div>
     </div>
   </footer>
@@ -83,7 +81,7 @@
       const countEl = document.getElementById("flanges-count");
       if (!grid) return;
 
-      const WHATSAPP_BASE = "https://wa.me/201158189240?text=";
+      const WHATSAPP_BASE = "[https://wa.me/201158189240?text=](https://wa.me/201158189240?text=)";
       const FALLBACK_IMG = "img/flange.jpeg";
       const PAGE_SIZE = 16;
 
@@ -91,7 +89,147 @@
         { code: "1", sku: "FL-AR-GIULIA-20T", name: "Alfa Romeo Giulia 2.0 Turbo Exhaust Flange", group: "turbo", spec: "ALFA ROMEO GIULIA · 2.0 Turbo Exhaust", img: "img/1.jpg" },
         { code: "2", sku: "FL-OPEL-INS-A", name: "Opel Insignia A Exhaust Flange", group: "exhaust", spec: "OPEL INSIGNIA A · Exhaust Fitment", img: "img/2.jpg" },
         { code: "3", sku: "FL-AUDI-20T", name: "Audi 2.0 Turbo Exhaust Flange", group: "turbo", spec: "AUDI · 2.0 Turbo Exhaust", img: "img/3.jpg" },
+        { code: "3", sku: "FL-OPEL-INS-LOW", name: "Opel Insignia A Lower Exhaust Flange", group: "exhaust", spec: "OPEL INSIGNIA A · Lower Exhaust", img: "img/3.jpg" },
         { code: "4", sku: "FL-VW-TFSI-TSI", name: "VW TFSI/TSI 2.0 Turbo Exhaust Flange", group: "turbo", spec: "VW TFSI/TSI · 2.0 Turbo Exhaust", img: "img/4.jpg" },
         { code: "5", sku: "FL-UNI-2IN", name: "Universal Flange 2 Inch", group: "universal", spec: "UNIVERSAL FLANGE · 2 Inch", img: "img/5.jpg" },
         { code: "6", sku: "FL-UNI-3IN", name: "Universal Flange 3 Inch", group: "universal", spec: "UNIVERSAL FLANGE · 3 Inch", img: "img/6.jpg" },
-        { code: "7", sku: "FL-UNI-25IN", name: "Universal Flange 2.5 Inch", group: "universal", spec: "UNIVERSAL FLANGE · 2.5 Inch
+        { code: "7", sku: "FL-UNI-25IN", name: "Universal Flange 2.5 Inch", group: "universal", spec: "UNIVERSAL FLANGE · 2.5 Inch", img: "img/7.jpg" },
+        { code: "8", sku: "FL-AR-GIULIA-LOW", name: "Alfa Romeo Giulia Lower Flange", group: "exhaust", spec: "ALFA ROMEO GIULIA · Lower Flange", img: "img/8.jpg" },
+        { code: "9", sku: "FL-MB-CGI1800", name: "Mercedes-Benz CGI 1800 Turbo Flange", group: "turbo", spec: "MERCEDES-BENZ · CGI 1800 Turbo", img: "img/9.jpg" },
+        { code: "10", sku: "FL-OPEL-INS-2000T", name: "Opel Insignia A 2000 Turbo Flange", group: "turbo", spec: "OPEL INSIGNIA A · 2000 Turbo", img: "img/10.jpg" },
+        { code: "11", sku: "FL-HONDA-CIVIC-15T-LOW", name: "Honda Civic 1500 Turbo Lower Flange", group: "exhaust", spec: "HONDA CIVIC · 1500 Turbo Lower", img: "img/11.jpg" },
+        { code: "12", sku: "FL-HONDA-CIVIC-15T", name: "Honda Civic 1500 Turbo Flange", group: "turbo", spec: "HONDA CIVIC · 1500 Turbo", img: "img/12.jpg" },
+        { code: "13", sku: "FL-MINI-16T", name: "Mini Cooper 1600 Turbo Flange", group: "turbo", spec: "MINI COOPER · 1600 Turbo", img: "img/13.jpg" },
+        { code: "14", sku: "FL-SEAT-16NA", name: "Seat Ibiza / Leon 1600 NA Flange", group: "exhaust", spec: "SEAT IBIZA / LEON · 1600 NA", img: "img/14.jpg" },
+        { code: "15", sku: "FL-OPEL-ASTRA-14T", name: "Opel Astra 1400 Turbo Flange", group: "turbo", spec: "OPEL ASTRA · 1400 Turbo", img: "img/15.jpg" }
+      ];
+
+      let catalog = FALLBACK_CATALOG;
+      let activeGroup = "all";
+      let visibleCount = PAGE_SIZE;
+
+      function safeImgUrl(url) {
+        if (!url) return FALLBACK_IMG;
+        const trimmed = String(url).trim();
+        if (trimmed.startsWith("img/") || trimmed.startsWith("./img/") || trimmed.startsWith("/img/")) {
+          return trimmed;
+        }
+        try {
+          const parsed = new URL(trimmed);
+          return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : FALLBACK_IMG;
+        } catch {
+          return FALLBACK_IMG;
+        }
+      }
+
+      function resolveCardImage(item) {
+        if (item && item.code) {
+          const cleanCode = String(item.code).trim().replace(/[^a-zA-Z0-9_-]/g, "");
+          if (cleanCode) return `img/${cleanCode}.jpg`;
+        }
+        return safeImgUrl(item?.img);
+      }
+
+      function escapeHtml(val) {
+        return String(val ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/"/g, "&quot;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function getFilteredItems() {
+        const q = (search?.value || "").trim().toLowerCase();
+        return catalog.filter((item) => {
+          const matchGroup = activeGroup === "all" || item.group === activeGroup;
+          const matchQuery = !q || `${item.code || ""} ${item.sku || ""} ${item.name || ""} ${item.spec || ""}`.toLowerCase().includes(q);
+          return matchGroup && matchQuery;
+        });
+      }
+
+      function render() {
+        const filtered = getFilteredItems();
+        const slice = filtered.slice(0, visibleCount);
+
+        if (!slice.length) {
+          grid.innerHTML = `<p class="col-span-full text-sm text-slate-500">No matching flanges found.</p>`;
+        } else {
+          grid.innerHTML = slice.map((item) => {
+            const imgUrl = escapeHtml(resolveCardImage(item));
+            const codeLabel = item.code ? `#${escapeHtml(item.code)}` : "";
+            const sku = escapeHtml(item.sku || "");
+            const metaLine = [codeLabel, sku].filter(Boolean).join(" · ");
+            const name = escapeHtml(item.name || "Flange Item");
+            const spec = escapeHtml(item.spec || "");
+            const msg = encodeURIComponent(`Quote request: ${metaLine} - ${item.name}`);
+
+            return `
+              <article class="stainless-card group flex flex-col overflow-hidden rounded-xl">
+                <div class="aspect-[16/10] overflow-hidden border-b border-slate-200 bg-black">
+                  <img src="${imgUrl}" alt="${name}" width="800" height="500" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';" />
+                </div>
+                <div class="flex flex-1 flex-col p-4">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">${metaLine}</span>
+                  <h2 class="mt-1 font-display text-xl font-bold uppercase text-slate-900">${name}</h2>
+                  <p class="mt-1 text-xs text-slate-600">${spec}</p>
+                  <a href="${WHATSAPP_BASE}${msg}" target="_blank" rel="noopener noreferrer" class="btn-stainless mt-4 rounded-md py-2 text-center text-xs font-bold uppercase tracking-wider">Quote on WhatsApp</a>
+                </div>
+              </article>
+            `;
+          }).join("");
+        }
+
+        if (countEl) {
+          countEl.textContent = filtered.length
+            ? `Showing ${slice.length} of ${filtered.length} items`
+            : "0 items";
+        }
+        if (moreBtn) {
+          moreBtn.classList.toggle("hidden", slice.length >= filtered.length);
+        }
+      }
+
+      filters?.addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-filter]");
+        if (!btn) return;
+        activeGroup = btn.dataset.filter;
+        visibleCount = PAGE_SIZE;
+        filters.querySelectorAll("button[data-filter]").forEach((b) => {
+          const active = b === btn;
+          b.className = active
+            ? "rounded-md bg-slate-900 px-3 py-1.5 text-xs font-bold uppercase text-white"
+            : "rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50";
+        });
+        render();
+      });
+
+      search?.addEventListener("input", () => {
+        visibleCount = PAGE_SIZE;
+        render();
+      });
+
+      moreBtn?.addEventListener("click", () => {
+        visibleCount += PAGE_SIZE;
+        render();
+      });
+
+      render();
+
+      fetch("data/flanges.json", { cache: "no-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((data) => {
+          if (Array.isArray(data) && data.length) {
+            catalog = data;
+            render();
+          }
+        })
+        .catch((err) => {
+          console.warn("Using fallback flanges catalog:", err);
+        });
+    })();
+  </script>
+</body>
+</html>
