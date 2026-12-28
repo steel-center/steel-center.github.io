@@ -114,7 +114,7 @@
     "price": 1650.00,
     "stock": 20,
     "description": "150A air-cooled TIG torch featuring a flexible head and valve handle for precise amperage control. Ideal for confined spaces and intricate stainless steel fabrication.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/108.jpg"
   },
   {
     "sku": "WD-WP26-KIT",
@@ -123,7 +123,7 @@
     "price": 2100.00,
     "stock": 15,
     "description": "Heavy-duty 200A WP-26 style TIG torch with 4-meter cable. Compatible with Dinse 35-50 connectors, built for sustained high-amperage industrial welding tasks.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/108.jpg"
   },
   {
     "sku": "WD-PYREX-8",
@@ -141,7 +141,7 @@
     "price": 65.00,
     "stock": 250,
     "description": "2-pack stainless steel mesh diffusers for 3/32\" tungsten electrodes. Creates laminar gas flow for cleaner welds and reduced turbulence in the shielding gas envelope.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/wtg109.jpg"
   },
   {
     "sku": "WD-ARG-REG",
@@ -150,7 +150,7 @@
     "price": 1450.00,
     "stock": 35,
     "description": "Precision dual-gauge regulator for argon gas control. Features easy-read flowmeter for accurate CFH adjustment and robust construction for workshop durability.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/wtg110.jpg"
   },
   {
     "sku": "WD-PURGE-REG",
@@ -159,7 +159,7 @@
     "price": 1850.00,
     "stock": 20,
     "description": "Specialized regulator with dual outlets allowing simultaneous main torch and back-purge gas flow control. Essential for high-quality pipe welding requiring internal protection.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/wtg111.jpg"
   },
   {
     "sku": "WD-BACK-CAP",
@@ -168,7 +168,7 @@
     "price": 120.00,
     "stock": 180,
     "description": "Universal TIG torch back cap set including long, medium, and short lengths. Allows customization of torch balance and reach for different welding positions.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/wtg112.jpg"
   },
   {
     "sku": "WD-HOSE-ARG",
