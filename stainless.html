@@ -76,7 +76,7 @@ const countEl = document.getElementById("stainless-count");
 if (!grid) return;
 
 const WHATSAPP_BASE = "https://wa.me/201158189240?text=";
-const FALLBACK_IMG = "img/82.jpg"; // Updated fallback to match your fittings images
+const FALLBACK_IMG = "img/82.jpg"; // Default fallback for stainless items
 const PAGE_SIZE = 16;
 let catalog = [];
 let activeGroup = "all";
@@ -85,4 +85,3 @@ let visibleCount = PAGE_SIZE;
 function safeImgUrl(url) {
     if (!url) return FALLBACK_IMG;
     const trimmed = String(url).trim();
-    if (trimmed.startsWith("img/")
