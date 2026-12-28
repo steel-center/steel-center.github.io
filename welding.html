@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>TIG/MIG Welding Tools &amp; Filler Rods | Steel Center Cairo</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="antialiased selection:bg-sky-200 selection:text-slate-900">
+<header class="sticky top-0 z-50 border-b border-slate-300 bg-white/95 backdrop-blur-md">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+<a href="index.html" class="flex items-center gap-3 focus:outline-none">
+<div id="site-logo" class="flex h-11 w-11 items-center justify-center overflow-hidden rounded-lg border border-slate-300 bg-black">
+<img src="img/logo.jpg" alt="Steel Center logo" class="h-full w-full object-cover" />
+</div>
+<div class="leading-none">
+<div class="font-display text-2xl font-extrabold tracking-[0.14em] text-slate-900">STEEL</div>
+<div class="font-display -mt-0.5 text-xs font-bold tracking-[0.34em] text-slate-500">CENTER</div>
+</div>
+</a>
+<nav class="hidden items-center gap-7 md:flex">
+<a href="index.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Home</a>
+<a href="pipes.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Pipes</a>
+<a href="flanges.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Flanges</a>
+<a href="stainless.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Sheets &amp; Bars</a>
+<a href="welding.html" class="text-sm bold text-slate-900">Welding</a>
+<a href="contact.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Contact Us</a>
+</nav>
+<a href="contact.html" class="btn-stainless rounded-md px-4 py-2 text-xs font-bold uppercase tracking-wider">Get a Quote</a>
+</div>
+</header>
+<main class="py-12 lg:py-16">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<a href="index.html#categories" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-sky-700 hover:underline">&larr; Back to Categories</a>
+<h1 class="mt-3 font-display text-4xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-5xl">Welding Equipment, Rods &amp; Tools</h1>
+<p class="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">AWS A5.9 certified filler rods, TIG gas lens cups, argon regulators, and stainless finishing abrasives.</p>
+<div class="mt-8 flex flex-wrap items-center justify-between gap-3">
+<div id="welding-filters" class="flex flex-wrap gap-2">
+<button type="button" data-filter="all" class="rounded-md bg-slate-900 px-3 py-1.5 text-xs font-bold uppercase text-white">All</button>
+<button type="button" data-filter="rods" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50">Filler Rods</button>
+<button type="button" data-filter="torches" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50">Torches &amp; Argon</button>
+<button type="button" data-filter="safety" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50">PPE &amp; Abrasives</button>
+</div>
+<input id="welding-search" type="search" placeholder="Search SKU, ER308L, Argon, 3/32..." class="w-full rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-900 focus:border-slate-900 focus:outline-none sm:w-64" />
+</div>
+<div id="welding-grid" class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<p class="col-span-full text-sm text-slate-500">Loading welding catalog...</p>
+</div>
+<div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+<span id="welding-count" class="text-xs font-medium text-slate-600"></span>
+<button id="welding-more" type="button" class="btn-stainless hidden rounded-md px-5 py-2.5 text-xs font-bold uppercase tracking-wider">Show More</button>
+</div>
+</div>
+</main>
+<footer class="footer-safe-pad border-t border-slate-300 bg-slate-900 pt-8 text-xs text-slate-400">
+<div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
+<div class="font-display text-base font-extrabold tracking-widest text-white">STEEL CENTER &bull; CAIRO</div>
+<div class="flex flex-wrap items-center justify-center gap-5">
+<a href="index.html" class="hover:text-white">Home</a>
+<a href="contact.html" class="hover:text-white">Contact Us</a>
+<a href="https://wa.me/201158189240" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-400">WhatsApp: 01158189240</a>
+</div>
+</div>
+</footer>
+<script>
+(() => {
+const grid = document.getElementById("welding-grid");
+const search = document.getElementById("welding-search");
+const filters = document.getElementById("welding-filters");
+const moreBtn = document.getElementById("welding-more");
+const countEl = document.getElementById("welding-count");
+if (!grid) return;
+
+const WHATSAPP_BASE = "https://wa.me/201158189240?text=";
+const FALLBACK_IMG = "img/Tig-weldingaaa.jpg";
+const PAGE_SIZE = 16;
+let catalog = [];
+let activeGroup = "all";
+let visibleCount = PAGE_SIZE;
+
+function safeImgUrl(url) {
+    if (!url) return FALLBACK_IMG;
+    const trimmed = String(url).trim();
+    if (trimmed.startsWith("img/") || trimmed.startsWith("./img/") || trimmed.startsWith("/img/")) return trimmed;
+    try {
+        const parsed = new URL(trimmed);
+        return (parsed.protocol === "https:" || parsed.protocol === "http:") ? parsed.href : FALLBACK_IMG;
+    } catch { return FALLBACK_IMG; }
+}
+
+function escapeHtml(val) {
+    return String(val ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/"/g, "&quot;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+}
+
+function getFilteredItems() {
+    const q = (search?.value || "").trim().toLowerCase();
+    return catalog.filter((item) => {
+        // Map category key from products.json to filter logic
+        const matchGroup = activeGroup === "all" || item.category === activeGroup;
+        // Search across sku, title, and description
+        const matchQuery = !q || `${item.sku} ${item.title} ${item.description}`.toLowerCase().includes(q);
+        return matchGroup && matchQuery;
+    });
+}
+
+function render() {
+    const filtered = getFilteredItems();
+    const slice = filtered.slice(0, visibleCount);
+    
+    if (!slice.length) {
+        grid.innerHTML = `<p class="col-span-full text-sm text-slate-500">No matching welding items found.</p>`;
+    } else {
+        grid.innerHTML = slice.map((item) => {
+            const imgUrl = escapeHtml(safeImgUrl(item.image_url));
+            const sku = escapeHtml(item.sku || "");
+            const name = escapeHtml(item.title || "Welding Item");
+            const spec = escapeHtml(item.description || "");
+            const msg = encodeURIComponent(`Quote request: ${item.sku} - ${item.title}`);
+            
+            return `
+            <article class="stainless-card group flex flex-col overflow-hidden rounded-xl">
+                <div class="aspect-[16/10] overflow-hidden border-b border-slate-200 bg-black">
+                    <img src="${imgUrl}" alt="${name}" width="800" height="500" 
+                         class="h-full w-full object-cover transition duration-300 group-hover:scale-105" 
+                         loading="lazy" 
+                         onerror="this.onerror=null;this.src='${FALLBACK_IMG}';" />
+                </div>
+                <div class="flex flex-1 flex-col p-4">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">${sku}</span>
+                    <h2 class="mt-1 font-display text-xl font-bold uppercase text-slate-900">${name}</h2>
+                    <p class="mt-1 text-xs text-slate-600 line-clamp-2">${spec}</p>
+                    <a href="${WHATSAPP_BASE}${msg}" target="_blank" rel="noopener noreferrer" 
+                       class="btn-stainless mt-4 rounded-md py-2 text-center text-xs font-bold uppercase tracking-wider">
+                        Quote on WhatsApp
+                    </a>
+                </div>
+            </article>
+            `;
+        }).join("");
+    }
+
+    if (countEl) {
+        countEl.textContent = filtered.length
+            ? `Showing ${slice.length} of ${filtered.length} items`
+            : "0 items";
+    }
+    if (moreBtn) {
+        moreBtn.classList.toggle("hidden", slice.length >= filtered.length);
+    }
+}
+
+filters?.addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-filter]");
+    if (!btn) return;
+    activeGroup = btn.dataset.filter;
+    visibleCount = PAGE_SIZE;
+    filters.querySelectorAll("button[data-filter]").forEach((b) => {
+        const active = b === btn;
+        b.className = active
+            ? "rounded-md bg-slate-900 px-3 py-1.5 text-xs font-bold uppercase text-white"
+            : "rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50";
+    });
+    render();
+});
+
+search?.addEventListener("input", () => {
+    visibleCount = PAGE_SIZE;
+    render();
+});
+
+moreBtn?.addEventListener("click", () => {
+    visibleCount += PAGE_SIZE;
+    render();
+});
+
+// Fetch from js/products.json instead of data/welding.json
+fetch("js/products.json", { cache: "no-cache" })
+.then((res) => {
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+})
+.then((data) => {
+    catalog = Array.isArray(data) && data.length ? data : [];
+    render();
+})
+.catch((err) => {
+    console.error("Failed to load products.json:", err);
+    grid.innerHTML = `<p class="col-span-full text-sm text-red-500">Unable to load catalog. Please check js/products.json path.</p>`;
+});
+})();
+</script>
+</body>
+</html>
