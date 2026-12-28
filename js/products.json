@@ -90,15 +90,6 @@
     "image_url": "img/wt106.jpg"
   },
   {
-    "sku": "WD-PURGE-SOL",
-    "title": "Water-Soluble Purge Paper Roll",
-    "category": "torches",
-    "price": 280.00,
-    "stock": 100,
-    "description": "Specialized purge paper that dissolves cleanly in water after welding. Essential for back-purging pipe joints to prevent oxidation on the root pass without leaving residue.",
-    "image_url": "img/Tig-weldingaaa.jpg"
-  },
-  {
     "sku": "WD-ROD-CASE",
     "title": "Airtight Electrode Storage Tube",
     "category": "safety",
@@ -207,15 +198,6 @@
     "image_url": "img/wtg116.jpg"
   },
   {
-    "sku": "WD-PURGE-PLUG",
-    "title": "Pipe Purge Dam Bladders (2\"\u20134\")",
-    "category": "torches",
-    "price": 320.00,
-    "stock": 60,
-    "description": "Inflatable purge dam bladders sized for 2\" to 4\" pipes. Essential for exhaust header back-purging to create an oxygen-free environment inside the pipe during welding.",
-    "image_url": "img/Tig welding torche.jpg"
-  },
-  {
     "sku": "WD-GROUND-CL",
     "title": "Earth Clamp 500A",
     "category": "safety",
@@ -261,24 +243,6 @@
     "image_url": "img/wt115.jpg"
   },
   {
-    "sku": "WD-TUNG-SHRP",
-    "title": "Diamond Tungsten Grinder Wheel",
-    "category": "safety",
-    "price": 350.00,
-    "stock": 50,
-    "description": "Specialized diamond grinding wheel designed exclusively for sharpening tungsten electrodes. Ensures consistent point geometry for optimal arc stability and weld penetration.",
-    "image_url": "img/wt115.jpg"
-  },
-  {
-    "sku": "WD-GLV-LTHR",
-    "title": "Split-Cowhide MIG/Stick Gloves",
-    "category": "safety",
-    "price": 145.00,
-    "stock": 180,
-    "description": "Heavy-duty split-cowhide gloves with Kevlar stitching and 14\" gauntlet cuff. Designed for MIG and Stick welding processes requiring maximum heat and spark protection.",
-    "image_url": "img/w50.jpg"
-  },
-  {
     "sku": "WD-APRON-LTH",
     "title": "Welder Leather Apron",
     "category": "safety",
@@ -320,97 +284,4 @@
     "category": "safety",
     "price": 25.00,
     "stock": 500,
-    "description": "Yongtai brand 125x1.2x22.2mm thin cutting disc. Optimized for clean metal cutting at 12,200 RPM with minimal burr formation and extended service life.",
-    "image_url": "img/wt117.jpg"
-  },
-  {
-    "sku": "WD-BRUSH-SS",
-    "title": "Cut-Off Disc 14\" (Metal Cutting)",
-    "category": "safety",
-    "price": 185.00,
-    "stock": 80,
-    "description": "Large format 355x3.0mm cut-off disc with 25.4mm bore. Rated for 4,400 RPM operation, ideal for heavy structural steel cutting and fabrication workshops.",
-    "image_url": "img/wt117.jpg"
-  },
-  {
-    "sku": "WD-PICKL-GEL",
-    "title": "9\" Yellow Polishing Wheel",
-    "category": "safety",
-    "price": 220.00,
-    "stock": 60,
-    "description": "225mm treated pleated cotton polishing wheel with 1\" arbor. Designed for final finish polishing of stainless steel surfaces to achieve mirror-like reflectivity.",
-    "image_url": "img/wt118.jpg"
-  },
-  {
-    "sku": "WD-SPAT-SPRAY",
-    "title": "Blue Polishing Compound Bar",
-    "category": "safety",
-    "price": 65.00,
-    "stock": 150,
-    "description": "1000g solid block blue polishing compound specifically formulated for stainless steel and brass finishing. Produces high-luster satin to mirror finishes when applied correctly.",
-    "image_url": "img/wt119.jpg"
-  },
-  {
-    "sku": "WD-MAG-SQ90",
-    "title": "5\" Red Scratch Removal Disc",
-    "category": "safety",
-    "price": 85.00,
-    "stock": 120,
-    "description": "125x22.23mm non-woven nylon fiber disc in red grade. Effective scratch removal and surface blending without altering part dimensions or creating deep gouges.",
-    "image_url": "img/wt120.jpg"
-  },
-  {
-    "sku": "WD-CLMP-FC",
-    "title": "Jumbo Yellow Polishing Wheel 14\"",
-    "category": "safety",
-    "price": 450.00,
-    "stock": 35,
-    "description": "Industrial jumbo 14\" yellow polishing wheel for large surface area finishing. Constructed with durable cotton layers for consistent pressure distribution during polishing.",
-    "image_url": "img/wt118.jpg"
-  },
-  {
-    "sku": "WD-GAUGE-WD",
-    "title": "Weld Fillet & Gap Gauge",
-    "category": "safety",
-    "price": 195.00,
-    "stock": 90,
-    "description": "Precision weld inspection gauge featuring both metric and imperial measurements. Essential tool for QC inspection of fillet weld sizes and root gap verification.",
-    "image_url": "img/50.jpg"
-  },
-  {
-    "sku": "WD-SOAP-STN",
-    "title": "Soapstone Markers (12-Pack)",
-    "category": "safety",
-    "price": 45.00,
-    "stock": 250,
-    "description": "12-pack soapstone markers with brass holder included. Heat-resistant marking solution for layout work on hot metal surfaces where standard pencils would burn away.",
-    "image_url": "img/50.jpg"
-  },
-  {
-    "sku": "WD-SLEEVE-FR",
-    "title": "Flame-Retardant Arm Sleeves",
-    "category": "safety",
-    "price": 125.00,
-    "stock": 140,
-    "description": "Breathable para-aramid arm sleeves providing flame retardant protection. Lightweight design allows airflow while preventing spark burns during overhead welding positions.",
-    "image_url": "img/w310.jpg"
-  },
-  {
-    "sku": "WD-EAR-PLUG",
-    "title": "Corded Foam Earplugs (50 Pairs)",
-    "category": "safety",
-    "price": 35.00,
-    "stock": 300,
-    "description": "50 pairs of corded foam earplugs for grinding and shop noise protection. Corded design prevents loss in industrial environments while providing effective hearing conservation.",
-    "image_url": "img/50.jpg"
-  },
-  {
-    "sku": "WD-MASK-FFP3",
-    "title": "Welding Fume Respirator Valves",
-    "category": "safety",
-    "price": 85.00,
-    "stock": 200,
-    "description": "FFP3 rated welding fume respirators with activated carbon layer. 10-pack provides essential respiratory protection against hazardous metal fumes and particulates.",
-    "image_url": "img/50.jpg"
-  }
-]
+    "description": "Yongtai brand 125x1.2x22.2mm thin cutting disc. Optimized for clean metal cutting at 12,2
