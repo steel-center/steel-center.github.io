@@ -52,4 +52,151 @@
 </div>
 <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
 <span id="stainless-count" class="text-xs font-medium text-slate-600"></span>
-<button id="stainless-more" type="button" class="btn-stainless hidden rounded-md px-5 py-2
+<button id="stainless-more" type="button" class="btn-stainless hidden rounded-md px-5 py-2.5 text-xs font-bold uppercase tracking-wider">Show More</button>
+</div>
+</div>
+</main>
+<footer class="footer-safe-pad border-t border-slate-300 bg-slate-900 pt-8 text-xs text-slate-400">
+<div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
+<div class="font-display text-base font-extrabold tracking-widest text-white">STEEL CENTER &bull; CAIRO</div>
+<div class="flex flex-wrap items-center justify-center gap-5">
+<a href="index.html" class="hover:text-white">Home</a>
+<a href="contact.html" class="hover:text-white">Contact Us</a>
+<a href="https://wa.me/201158189240" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-400">WhatsApp: 01158189240</a>
+</div>
+</div>
+</footer>
+<script>
+(() => {
+const grid = document.getElementById("stainless-grid");
+const search = document.getElementById("stainless-search");
+const filters = document.getElementById("stainless-filters");
+const moreBtn = document.getElementById("stainless-more");
+const countEl = document.getElementById("stainless-count");
+if (!grid) return;
+
+const WHATSAPP_BASE = "https://wa.me/201158189240?text=";
+const FALLBACK_IMG = "img/82.jpg";
+const PAGE_SIZE = 16;
+let catalog = [];
+let activeGroup = "all";
+let visibleCount = PAGE_SIZE;
+
+function safeImgUrl(url) {
+    if (!url) return FALLBACK_IMG;
+    const trimmed = String(url).trim();
+    if (trimmed.startsWith("img/") || trimmed.startsWith("./img/") || trimmed.startsWith("/img/")) return trimmed;
+    try {
+        const parsed = new URL(trimmed);
+        return (parsed.protocol === "https:" || parsed.protocol === "http:") ? parsed.href : FALLBACK_IMG;
+    } catch { return FALLBACK_IMG; }
+}
+
+function escapeHtml(val) {
+    return String(val ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/"/g, "&quot;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+}
+
+function getFilteredItems() {
+    const q = (search?.value || "").trim().toLowerCase();
+    return catalog.filter((item) => {
+        // FIXED: Now matches 'group' key from updated JSON
+        const matchGroup = activeGroup === "all" || item.group === activeGroup;
+        // FIXED: Now searches 'name' and 'spec' keys
+        const matchQuery = !q || `${item.sku} ${item.name} ${item.spec}`.toLowerCase().includes(q);
+        return matchGroup && matchQuery;
+    });
+}
+
+function render() {
+    const filtered = getFilteredItems();
+    const slice = filtered.slice(0, visibleCount);
+    
+    if (!slice.length) {
+        grid.innerHTML = `<p class="col-span-full text-sm text-slate-500">No matching stainless steel items found.</p>`;
+    } else {
+        grid.innerHTML = slice.map((item) => {
+            // FIXED: Maps to 'img', 'name', 'spec' instead of image_url/title/description
+            const imgUrl = escapeHtml(safeImgUrl(item.img));
+            const sku = escapeHtml(item.sku || "");
+            const name = escapeHtml(item.name || "Stainless Item");
+            const spec = escapeHtml(item.spec || "");
+            const msg = encodeURIComponent(`Quote request: ${item.sku} - ${item.name}`);
+            
+            return `
+            <article class="stainless-card group flex flex-col overflow-hidden rounded-xl">
+                <div class="aspect-[16/10] overflow-hidden border-b border-slate-200 bg-black">
+                    <img src="${imgUrl}" alt="${name}" width="800" height="500" 
+                         class="h-full w-full object-cover transition duration-300 group-hover:scale-105" 
+                         loading="lazy" 
+                         onerror="this.onerror=null;this.src='${FALLBACK_IMG}';" />
+                </div>
+                <div class="flex flex-1 flex-col p-4">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">${sku}</span>
+                    <h2 class="mt-1 font-display text-xl font-bold uppercase text-slate-900">${name}</h2>
+                    <p class="mt-1 text-xs text-slate-600 line-clamp-2">${spec}</p>
+                    <a href="${WHATSAPP_BASE}${msg}" target="_blank" rel="noopener noreferrer" 
+                       class="btn-stainless mt-4 rounded-md py-2 text-center text-xs font-bold uppercase tracking-wider">
+                        Quote on WhatsApp
+                    </a>
+                </div>
+            </article>
+            `;
+        }).join("");
+    }
+
+    if (countEl) {
+        countEl.textContent = filtered.length
+            ? `Showing ${slice.length} of ${filtered.length} items`
+            : "0 items";
+    }
+    if (moreBtn) {
+        moreBtn.classList.toggle("hidden", slice.length >= filtered.length);
+    }
+}
+
+filters?.addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-filter]");
+    if (!btn) return;
+    activeGroup = btn.dataset.filter;
+    visibleCount = PAGE_SIZE;
+    filters.querySelectorAll("button[data-filter]").forEach((b) => {
+        const active = b === btn;
+        b.className = active
+            ? "rounded-md bg-slate-900 px-3 py-1.5 text-xs font-bold uppercase text-white"
+            : "rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50";
+    });
+    render();
+});
+
+search?.addEventListener("input", () => {
+    visibleCount = PAGE_SIZE;
+    render();
+});
+
+moreBtn?.addEventListener("click", () => {
+    visibleCount += PAGE_SIZE;
+    render();
+});
+
+// Fetch from js/stainless.json
+fetch("js/stainless.json", { cache: "no-cache" })
+.then((res) => {
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+})
+.then((data) => {
+    catalog = Array.isArray(data) && data.length ? data : [];
+    render();
+})
+.catch((err) => {
+    console.error("Failed to load stainless.json:", err);
+    grid.innerHTML = `<p class="col-span-full text-sm text-red-500">Unable to load catalog. Please check js/stainless.json path.</p>`;
+});
+})();
+</script>
+</body>
+</html>
