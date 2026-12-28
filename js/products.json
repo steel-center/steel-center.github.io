@@ -15,7 +15,7 @@
     "price": 1850.00,
     "stock": 25,
     "description": "Complete TIG torch setup with gas lens kit designed for 100% Argon shielding. Includes #7 and #8 cups with optimal flow rate of 15\u201320 CFH for superior weld coverage.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/wtg113.jpg"
   },
   {
     "sku": "WD-GLV-TIG",
@@ -177,7 +177,7 @@
     "price": 350.00,
     "stock": 80,
     "description": "5-meter braided argon hose with quick-connect fittings included. Kink-resistant design ensures consistent gas delivery from regulator to torch without pressure drops.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/wtg114.jpg"
   },
   {
     "sku": "WD-FOOT-PDL",
