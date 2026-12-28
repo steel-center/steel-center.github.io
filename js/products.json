@@ -6,7 +6,7 @@
     "price": 450.00,
     "stock": 120,
     "description": "AWS A5.9 certified stainless steel TIG filler rods available in ER308L, ER316L, and ER309L grades. Sizes include 1/16\", 3/32\", and 1/8\" for precision welding applications.",
-    "image_url": "img/Tig-weldingaaa.jpg"
+    "image_url": "img/wt106.jpg"
   },
   {
     "sku": "WD-TIG-GL8",
@@ -114,7 +114,7 @@
     "price": 1650.00,
     "stock": 20,
     "description": "150A air-cooled TIG torch featuring a flexible head and valve handle for precise amperage control. Ideal for confined spaces and intricate stainless steel fabrication.",
-    "image_url": "img/108.jpg"
+    "image_url": "img/wt150.jpg"
   },
   {
     "sku": "WD-WP26-KIT",
