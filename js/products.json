@@ -126,13 +126,13 @@
     "image_url": "img/Tig welding torche.jpg"
   },
   {
-    "sku": "tig-cup15",
+    "sku": "wtc15",
     "title": "SSBBW Ceramic Cup #19",
-    "category": "torches",
+    "category": "torches",t
     "price": 45.00,
     "stock": 300,
     "description": "Furick-style SSBBW ceramic cup with 28.5mm internal diameter. Designed for DC-only TIG applications requiring wide gas coverage and clear visibility of the weld pool.",
-    "image_url": "img/tigcup15.jpg"
+    "image_url": "img/wtc15.jpg"
   },
   {
     "sku": "WD-GL-COLLET",
