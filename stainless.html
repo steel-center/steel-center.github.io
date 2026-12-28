@@ -1,72 +1,88 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Stainless Steel Sheets, Plates &amp; Bars | Steel Center Cairo</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Stainless Steel Pipes, Fittings &amp; Bars | Steel Center Cairo</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
 </head>
-<body class="antialiased">
+<body class="antialiased selection:bg-sky-200 selection:text-slate-900">
+<header class="sticky top-0 z-50 border-b border-slate-300 bg-white/95 backdrop-blur-md">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+<a href="index.html" class="flex items-center gap-3 focus:outline-none">
+<div id="site-logo" class="flex h-11 w-11 items-center justify-center overflow-hidden rounded-lg border border-slate-300 bg-black">
+<img src="img/logo.jpg" alt="Steel Center logo" class="h-full w-full object-cover" />
+</div>
+<div class="leading-none">
+<div class="font-display text-2xl font-extrabold tracking-[0.14em] text-slate-900">STEEL</div>
+<div class="font-display -mt-0.5 text-xs font-bold tracking-[0.34em] text-slate-500">CENTER</div>
+</div>
+</a>
+<nav class="hidden items-center gap-7 md:flex">
+<a href="index.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Home</a>
+<a href="pipes.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Pipes</a>
+<a href="flanges.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Flanges</a>
+<a href="stainless.html" class="text-sm font-bold text-slate-900">Sheets &amp; Bars</a>
+<a href="welding.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Welding</a>
+<a href="contact.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Contact Us</a>
+</nav>
+<a href="contact.html" class="btn-stainless rounded-md px-4 py-2 text-xs font-bold uppercase tracking-wider">Get a Quote</a>
+</div>
+</header>
+<main class="py-12 lg:py-16">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<a href="index.html#categories" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-sky-700 hover:underline">&larr; Back to Categories</a>
+<h1 class="mt-3 font-display text-4xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-5xl">Stainless Steel Sheets, Bars &amp; Fittings</h1>
+<p class="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">Premium SS304/SS201 pipes, precision elbows, solid round bars, and industrial flanges for fabrication.</p>
+<div class="mt-8 flex flex-wrap items-center justify-between gap-3">
+<div id="stainless-filters" class="flex flex-wrap gap-2">
+<button type="button" data-filter="all" class="rounded-md bg-slate-900 px-3 py-1.5 text-xs font-bold uppercase text-white">All</button>
+<button type="button" data-filter="fittings" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50">Fittings</button>
+<button type="button" data-filter="bars" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50">Bars</button>
+<button type="button" data-filter="pipes" class="rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold uppercase text-slate-700 hover:bg-slate-50">Pipes</button>
+</div>
+<input id="stainless-search" type="search" placeholder="Search SKU, SS304, Elbow, Pipe..." class="w-full rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-900 focus:border-slate-900 focus:outline-none sm:w-64" />
+</div>
+<div id="stainless-grid" class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<p class="col-span-full text-sm text-slate-500">Loading stainless steel catalog...</p>
+</div>
+<div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+<span id="stainless-count" class="text-xs font-medium text-slate-600"></span>
+<button id="stainless-more" type="button" class="btn-stainless hidden rounded-md px-5 py-2.5 text-xs font-bold uppercase tracking-wider">Show More</button>
+</div>
+</div>
+</main>
+<footer class="footer-safe-pad border-t border-slate-300 bg-slate-900 pt-8 text-xs text-slate-400">
+<div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
+<div class="font-display text-base font-extrabold tracking-widest text-white">STEEL CENTER &bull; CAIRO</div>
+<div class="flex flex-wrap items-center justify-center gap-5">
+<a href="index.html" class="hover:text-white">Home</a>
+<a href="contact.html" class="hover:text-white">Contact Us</a>
+<a href="https://wa.me/201158189240" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-400">WhatsApp: 01158189240</a>
+</div>
+</div>
+</footer>
+<script>
+(() => {
+const grid = document.getElementById("stainless-grid");
+const search = document.getElementById("stainless-search");
+const filters = document.getElementById("stainless-filters");
+const moreBtn = document.getElementById("stainless-more");
+const countEl = document.getElementById("stainless-count");
+if (!grid) return;
 
-  <header class="sticky top-0 z-50 border-b border-slate-300 bg-white/95 backdrop-blur-md">
-    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-      <a href="index.html" class="flex items-center gap-3">
-        <div class="flex h-11 w-11 items-center justify-center rounded-lg border-2 border-slate-400 bg-gradient-to-br from-slate-100 via-slate-300 to-slate-500">
-          <span class="font-display text-2xl font-extrabold text-slate-900">S</span>
-        </div>
-        <div class="leading-none">
-          <div class="font-display text-2xl font-extrabold tracking-[0.14em] text-slate-900">STEEL</div>
-          <div class="font-display -mt-0.5 text-xs font-bold tracking-[0.34em] text-slate-500">CENTER</div>
-        </div>
-      </a>
-      <nav class="hidden items-center gap-7 md:flex">
-        <a href="index.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Home</a>
-        <a href="pipes.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Pipes</a>
-        <a href="flanges.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Flanges</a>
-        <a href="stainless.html" class="text-sm font-bold text-slate-900">Sheets &amp; Bars</a>
-        <a href="welding.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Welding</a>
-        <a href="contact.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">Contact Us</a>
-      </nav>
-      <a href="contact.html" class="btn-stainless rounded-md px-4 py-2 text-xs font-bold uppercase tracking-wider">Get a Quote</a>
-    </div>
-  </header>
+const WHATSAPP_BASE = "https://wa.me/201158189240?text=";
+const FALLBACK_IMG = "img/82.jpg"; // Updated fallback to match your fittings images
+const PAGE_SIZE = 16;
+let catalog = [];
+let activeGroup = "all";
+let visibleCount = PAGE_SIZE;
 
-  <main class="py-12 lg:py-16">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <a href="index.html#categories" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-sky-700 hover:underline">&larr; Back to Categories</a>
-      <h1 class="mt-3 font-display text-4xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-5xl">Stainless Steel Sheets, Plates &amp; Bars</h1>
-      <p class="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">Raw SS304, 304L, 316, and 316L stock ready for custom laser cutting, heat shielding, and industrial fabrication.</p>
-
-      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <article class="stainless-card flex flex-col overflow-hidden rounded-xl">
-          <div class="brushed-bg flex aspect-[16/9] items-center justify-center border-b border-slate-200 text-xs font-bold uppercase tracking-widest text-slate-500">Photo Slot &bull; SS304/316L Sheets</div>
-          <div class="flex flex-1 flex-col p-5">
-            <h2 class="font-display text-2xl font-bold uppercase text-slate-900">Sheets &amp; Plates</h2>
-            <p class="mt-1.5 text-sm text-slate-600">Available in 2B mill, No. 4 satin brushed, and mirror finishes.</p>
-            <dl class="mt-4 space-y-1 border-t border-slate-200 pt-3 text-xs">
-              <div class="flex justify-between"><dt class="text-slate-500">Grades</dt><dd class="font-semibold text-slate-900">SS304, 304L, 316L</dd></div>
-              <div class="flex justify-between"><dt class="text-slate-500">Format</dt><dd class="font-semibold text-slate-900">Full sheet or custom cut</dd></div>
-            </dl>
-            <a href="https://wa.me/201158189240?text=Quote%20request%3A%20Stainless%20Steel%20Sheets%20%26%20Plates" target="_blank" rel="noopener noreferrer" class="btn-stainless mt-5 rounded-md py-2.5 text-center text-xs font-bold uppercase tracking-wider">Quote on WhatsApp</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </main>
-
-  <footer class="footer-safe-pad border-t border-slate-300 bg-slate-900 pt-8 text-xs text-slate-400">
-    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
-      <div class="font-display text-base font-extrabold tracking-widest text-white">STEEL CENTER &bull; CAIRO</div>
-      <div class="flex flex-wrap items-center justify-center gap-5">
-        <a href="index.html" class="hover:text-white">Home</a>
-        <a href="contact.html" class="hover:text-white">Contact Us</a>
-        <a href="https://wa.me/201158189240" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-400">WhatsApp: 01158189240</a>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
+function safeImgUrl(url) {
+    if (!url) return FALLBACK_IMG;
+    const trimmed = String(url).trim();
+    if (trimmed.startsWith("img/")
