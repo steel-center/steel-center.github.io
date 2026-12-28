@@ -28,12 +28,12 @@
   },
   {
     "sku": "WD-308L-16-1K",
-    "title": "ER308L TIG Rods 1.6mm (1 KG Tube)",
+    "title": "ER308L TIG  1.6mm (1 KG Tube)",
     "category": "rods",
     "price": 380.00,
     "stock": 85,
     "description": "Premium ER308L TIG welding rods in 1.6mm diameter packaged in a protective 1kg tube. Compliant with AWS A5.9 standard, ideal for SS304/308 base metals at 1000mm length.",
-    "image_url": "img/Tig-weldingaaa.jpg"
+    "image_url": "img/wt106.jpg"
   },
   {
     "sku": "WD-308L-24-1K",
@@ -42,7 +42,7 @@
     "price": 360.00,
     "stock": 90,
     "description": "Heavy-duty ER308L TIG filler rods measuring 2.4mm x 1000mm. Perfect for thicker stainless steel sections requiring higher deposition rates while maintaining AWS A5.9 certification.",
-    "image_url": "img/Tig-weldingaaa.jpg"
+    "image_url": "img/wt106.jpg"
   },
   {
     "sku": "WD-308L-32-2K",
@@ -51,7 +51,7 @@
     "price": 720.00,
     "stock": 45,
     "description": "Industrial grade ER308L TIG rods in 3.2mm diameter suitable for heavy pipe welding. Sold in economical 2.5kg packs, offering excellent arc stability and corrosion resistance.",
-    "image_url": "img/Tig-weldingaaa.jpg"
+    "image_url": "img/wt106.jpg"
   },
   {
     "sku": "WD-316L-16-1K",
@@ -60,7 +60,7 @@
     "price": 420.00,
     "stock": 60,
     "description": "Molybdenum-enhanced ER316L TIG rods providing superior corrosion resistance for marine and chemical environments. 1.6mm diameter, 1000mm length, AWS A5.9 compliant.",
-    "image_url": "img/Tig-weldingaaa.jpg"
+    "image_url": "img/wt106.jpg"
   },
   {
     "sku": "WD-316L-24-1K",
@@ -69,7 +69,7 @@
     "price": 400.00,
     "stock": 55,
     "description": "Marine-grade ER316L TIG filler rods in 2.4mm size. Specifically formulated for exhaust systems and high-corrosion applications requiring molybdenum alloy content.",
-    "image_url": "img/Tig-weldingaaa.jpg"
+    "image_url": "img/wt106.jpg"
   },
   {
     "sku": "WD-MIG-316-5K",
@@ -87,7 +87,7 @@
     "price": 550.00,
     "stock": 70,
     "description": "Carbon steel ER70S-6 TIG rods designed for jig and fixture tack welding. High manganese and silicon content ensures smooth arc transfer and strong bead appearance.",
-    "image_url": "img/Tig-weldingaaa.jpg"
+    "image_url": "img/wt106.jpg"
   },
   {
     "sku": "WD-PURGE-SOL",
