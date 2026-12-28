@@ -1,173 +1,135 @@
 [
   {
     "sku": "SS-ELB-63",
-    "title": "Elbow 63mm",
-    "category": "fittings",
-    "price": 45.00,
-    "stock": 120,
-    "description": "Standard stainless steel elbow fitting with 63mm diameter for industrial piping systems.",
-    "image_url": "img/82.jpg"
+    "name": "Elbow 63mm",
+    "group": "fittings",
+    "spec": "Standard stainless steel elbow fitting with 63mm diameter.",
+    "img": "img/82.jpg"
   },
   {
     "sku": "SS-ELB-76",
-    "title": "Elbow 76mm",
-    "category": "fittings",
-    "price": 65.00,
-    "stock": 95,
-    "description": "Durable 76mm stainless steel elbow designed for high-pressure fluid transport applications.",
-    "image_url": "img/83.jpg"
+    "name": "Elbow 76mm",
+    "group": "fittings",
+    "spec": "Durable 76mm stainless steel elbow for high-pressure transport.",
+    "img": "img/83.jpg"
   },
   {
     "sku": "SS-ELB-51",
-    "title": "Elbow 51mm",
-    "category": "fittings",
-    "price": 38.00,
-    "stock": 150,
-    "description": "Precision-engineered 51mm elbow fitting ensuring smooth directional flow changes in pipelines.",
-    "image_url": "img/84.jpg"
+    "name": "Elbow 51mm",
+    "group": "fittings",
+    "spec": "Precision-engineered 51mm elbow for smooth flow changes.",
+    "img": "img/84.jpg"
   },
   {
     "sku": "SS-ELB-101",
-    "title": "Elbow 101mm",
-    "category": "fittings",
-    "price": 120.00,
-    "stock": 60,
-    "description": "Heavy-duty 101mm stainless steel elbow suitable for large-scale industrial infrastructure projects.",
-    "image_url": "img/85.jpg"
+    "name": "Elbow 101mm",
+    "group": "fittings",
+    "spec": "Heavy-duty 101mm elbow for large-scale infrastructure.",
+    "img": "img/85.jpg"
   },
   {
     "sku": "SS-ELB-89-304",
-    "title": "Elbow 89mm SS 304",
-    "category": "fittings",
-    "price": 85.00,
-    "stock": 80,
-    "description": "Grade 304 stainless steel elbow measuring 89mm, offering superior corrosion resistance and longevity.",
-    "image_url": "img/86.jpg"
+    "name": "Elbow 89mm SS 304",
+    "group": "fittings",
+    "spec": "Grade 304 stainless steel elbow, 89mm diameter.",
+    "img": "img/86.jpg"
   },
   {
     "sku": "SS-ELB-76-304",
-    "title": "Elbow 76mm SS304",
-    "category": "fittings",
-    "price": 72.00,
-    "stock": 110,
-    "description": "High-quality SS304 76mm elbow fitting ideal for food processing and chemical industries.",
-    "image_url": "img/87.jpg"
+    "name": "Elbow 76mm SS304",
+    "group": "fittings",
+    "spec": "High-quality SS304 76mm elbow for food & chemical use.",
+    "img": "img/87.jpg"
   },
   {
     "sku": "SS-FLG-304",
-    "title": "Flange SS304",
-    "category": "fittings",
-    "price": 95.00,
-    "stock": 75,
-    "description": "Stainless steel 304 flange providing secure and leak-proof connections for pipe assemblies.",
-    "image_url": "img/88.jpg"
+    "name": "Flange SS304",
+    "group": "fittings",
+    "spec": "Stainless steel 304 flange for leak-proof connections.",
+    "img": "img/88.jpg"
   },
   {
     "sku": "SS-ELB-63-304",
-    "title": "Elbow 63mm SS304",
-    "category": "fittings",
-    "price": 52.00,
-    "stock": 130,
-    "description": "Corrosion-resistant SS304 elbow with 63mm bore size for reliable plumbing and industrial use.",
-    "image_url": "img/88.jpg"
+    "name": "Elbow 63mm SS304",
+    "group": "fittings",
+    "spec": "Corrosion-resistant SS304 elbow, 63mm bore size.",
+    "img": "img/88.jpg"
   },
   {
     "sku": "SS-ELB-38",
-    "title": "Elbow 38mm",
-    "category": "fittings",
-    "price": 28.00,
-    "stock": 200,
-    "description": "Compact 38mm stainless steel elbow perfect for tight spaces and smaller diameter piping networks.",
-    "image_url": "img/89.jpg"
+    "name": "Elbow 38mm",
+    "group": "fittings",
+    "spec": "Compact 38mm elbow for tight spaces and small pipes.",
+    "img": "img/89.jpg"
   },
   {
     "sku": "SS-ELB-25-304",
-    "title": "Elbow 25mm SS304",
-    "category": "fittings",
-    "price": 22.00,
-    "stock": 250,
-    "description": "Small-bore 25mm SS304 elbow featuring precise welding ends for seamless integration.",
-    "image_url": "img/91.jpg"
+    "name": "Elbow 25mm SS304",
+    "group": "fittings",
+    "spec": "Small-bore 25mm SS304 elbow with precise welding ends.",
+    "img": "img/91.jpg"
   },
   {
     "sku": "SS-ROD-10",
-    "title": "SS304 Rod 10mm",
-    "category": "bars",
-    "price": 15.00,
-    "stock": 500,
-    "description": "Solid round bar in Grade 304 stainless steel with 10mm diameter for machining and fabrication.",
-    "image_url": "img/92.jpg"
+    "name": "SS304 Rod 10mm",
+    "group": "bars",
+    "spec": "Solid round bar Grade 304, 10mm diameter.",
+    "img": "img/92.jpg"
   },
   {
     "sku": "SS-ROD-12",
-    "title": "SS304 Rod 12mm",
-    "category": "bars",
-    "price": 18.00,
-    "stock": 450,
-    "description": "Versatile 12mm SS304 round rod offering excellent tensile strength and weldability.",
-    "image_url": "img/93.jpg"
+    "name": "SS304 Rod 12mm",
+    "group": "bars",
+    "spec": "Versatile 12mm SS304 round rod, excellent weldability.",
+    "img": "img/93.jpg"
   },
   {
     "sku": "SS-PIP-51-201",
-    "title": "SS201 Pipe 51mm",
-    "category": "pipes",
-    "price": 42.00,
-    "stock": 180,
-    "description": "Cost-effective SS201 grade pipe with 51mm outer diameter for general structural applications.",
-    "image_url": "img/94.jpg"
+    "name": "SS201 Pipe 51mm",
+    "group": "pipes",
+    "spec": "Cost-effective SS201 pipe, 51mm OD for structural use.",
+    "img": "img/94.jpg"
   },
   {
     "sku": "SS-PIP-63-201",
-    "title": "SS201 Pipe 63mm",
-    "category": "pipes",
-    "price": 55.00,
-    "stock": 140,
-    "description": "Reliable 63mm SS201 pipe suitable for indoor architectural and light industrial uses.",
-    "image_url": "img/95.jpg"
+    "name": "SS201 Pipe 63mm",
+    "group": "pipes",
+    "spec": "Reliable 63mm SS201 pipe for architectural uses.",
+    "img": "img/95.jpg"
   },
   {
     "sku": "SS-PIP-76-201",
-    "title": "SS201 Pipe 76mm",
-    "category": "pipes",
-    "price": 68.00,
-    "stock": 110,
-    "description": "Medium-sized 76mm SS201 pipe balancing affordability with adequate mechanical properties.",
-    "image_url": "img/96.jpg"
+    "name": "SS201 Pipe 76mm",
+    "group": "pipes",
+    "spec": "Medium-sized 76mm SS201 pipe balancing cost & strength.",
+    "img": "img/96.jpg"
   },
   {
     "sku": "SS-PIP-89-304",
-    "title": "SS304 Pipe 89mm",
-    "category": "pipes",
-    "price": 110.00,
-    "stock": 85,
-    "description": "Premium Grade 304 pipe at 89mm diameter designed for harsh environments requiring rust protection.",
-    "image_url": "img/97.jpg"
+    "name": "SS304 Pipe 89mm",
+    "group": "pipes",
+    "spec": "Premium Grade 304 pipe, 89mm for harsh environments.",
+    "img": "img/97.jpg"
   },
   {
     "sku": "SS-PIP-101-201",
-    "title": "SS201 Pipe 101mm",
-    "category": "pipes",
-    "price": 95.00,
-    "stock": 70,
-    "description": "Large diameter 101mm SS201 pipe ideal for handrails, fencing, and non-critical fluid lines.",
-    "image_url": "img/98.jpg"
+    "name": "SS201 Pipe 101mm",
+    "group": "pipes",
+    "spec": "Large diameter 101mm SS201 pipe for handrails/fencing.",
+    "img": "img/98.jpg"
   },
   {
     "sku": "SS-PIP-76-304",
-    "title": "SS304 Pipe 76mm",
-    "category": "pipes",
-    "price": 88.00,
-    "stock": 95,
-    "description": "High-performance 76mm SS304 pipe ensuring long-term durability in corrosive conditions.",
-    "image_url": "img/99.jpg"
+    "name": "SS304 Pipe 76mm",
+    "group": "pipes",
+    "spec": "High-performance 76mm SS304 pipe for corrosive conditions.",
+    "img": "img/99.jpg"
   },
   {
     "sku": "SS-PIP-101-304",
-    "title": "SS304 Pipe 101mm",
-    "category": "pipes",
-    "price": 135.00,
-    "stock": 55,
-    "description": "Top-tier 101mm Grade 304 stainless steel pipe for critical industrial and marine applications.",
-    "image_url": "img/100.jpg"
+    "name": "SS304 Pipe 101mm",
+    "group": "pipes",
+    "spec": "Top-tier 101mm Grade 304 pipe for critical applications.",
+    "img": "img/100.jpg"
   }
 ]
