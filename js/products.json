@@ -24,7 +24,7 @@
     "price": 120.00,
     "stock": 200,
     "description": "Heat-resistant leather gloves specifically designed for TIG welding. Features extended cuff protection to prevent burns and ensure maximum dexterity during fine welding work.",
-    "image_url": "img/50.jpg"
+    "image_url": "img/w50.jpg"
   },
   {
     "sku": "WD-308L-16-1K",
@@ -231,7 +231,7 @@
     "price": 450.00,
     "stock": 75,
     "description": "High-flexibility welding ground cable constructed with 1000-strand pure copper and rubber jacket. Ensures minimal voltage drop and reliable circuit completion.",
-    "image_url": "img/50.jpg"
+    "image_url": "img/wt113.jpg"
   },
   {
     "sku": "WD-TUNG-2LA",
@@ -240,7 +240,7 @@
     "price": 180.00,
     "stock": 120,
     "description": "10-pack box of 2.4mm x 175mm TIG tungsten electrodes. General purpose electrodes suitable for AC/DC welding on various metals including aluminum and steel.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/wt115.jpg"
   },
   {
     "sku": "WD-TUNG-2CE",
@@ -249,7 +249,7 @@
     "price": 165.00,
     "stock": 140,
     "description": "Grey-tipped 2% ceriated tungsten electrodes in 1.6mm size. Excellent for low-amperage starts and DC welding applications requiring stable arc characteristics.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/wt115.jpg"
   },
   {
     "sku": "WD-TUNG-2TH",
@@ -258,7 +258,7 @@
     "price": 195.00,
     "stock": 110,
     "description": "Red-tipped 2% thoriated tungsten electrodes in 2.4mm size. Industry standard for DC steel and stainless steel welding with superior electron emission capabilities.",
-    "image_url": "img/Tig welding torche.jpg"
+    "image_url": "img/wt115.jpg"
   },
   {
     "sku": "WD-TUNG-SHRP",
@@ -267,7 +267,7 @@
     "price": 350.00,
     "stock": 50,
     "description": "Specialized diamond grinding wheel designed exclusively for sharpening tungsten electrodes. Ensures consistent point geometry for optimal arc stability and weld penetration.",
-    "image_url": "img/50.jpg"
+    "image_url": "img/wt115.jpg"
   },
   {
     "sku": "WD-GLV-LTHR",
@@ -276,7 +276,7 @@
     "price": 145.00,
     "stock": 180,
     "description": "Heavy-duty split-cowhide gloves with Kevlar stitching and 14\" gauntlet cuff. Designed for MIG and Stick welding processes requiring maximum heat and spark protection.",
-    "image_url": "img/50.jpg"
+    "image_url": "img/w50.jpg"
   },
   {
     "sku": "WD-APRON-LTH",
@@ -285,7 +285,7 @@
     "price": 380.00,
     "stock": 65,
     "description": "Full-length welder's leather apron providing comprehensive sparks and slag shield protection. Adjustable straps ensure comfortable fit for extended welding sessions.",
-    "image_url": "img/50.jpg"
+    "image_url": "img/wtg115.jpg"
   },
   {
     "sku": "WD-HELM-ADF",
@@ -294,7 +294,7 @@
     "price": 2850.00,
     "stock": 25,
     "description": "Professional auto-darkening helmet with star graphics design. Features DIN 9-13 shade range and 4 arc sensors for instant darkening response and superior eye protection.",
-    "image_url": "img/50.jpg"
+    "image_url": "img/wtg14.jpg"
   },
   {
     "sku": "WD-COV-LENS",
@@ -393,7 +393,7 @@
     "price": 125.00,
     "stock": 140,
     "description": "Breathable para-aramid arm sleeves providing flame retardant protection. Lightweight design allows airflow while preventing spark burns during overhead welding positions.",
-    "image_url": "img/50.jpg"
+    "image_url": "img/w310.jpg"
   },
   {
     "sku": "WD-EAR-PLUG",
