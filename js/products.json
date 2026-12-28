@@ -284,4 +284,70 @@
     "category": "safety",
     "price": 25.00,
     "stock": 500,
-    "description": "Yongtai brand 125x1.2x22.2mm thin cutting disc. Optimized for clean metal cutting at 12,2
+    "description": "Yongtai brand 125x1.2x22.2mm thin cutting disc. Optimized for clean metal cutting at 12,200 RPM with minimal burr formation and extended service life.",
+    "image_url": "img/wt117.jpg"
+  },
+  {
+    "sku": "WD-BRUSH-SS",
+    "title": "Cut-Off Disc 14\" (Metal Cutting)",
+    "category": "safety",
+    "price": 185.00,
+    "stock": 80,
+    "description": "Large format 355x3.0mm cut-off disc with 25.4mm bore. Rated for 4,400 RPM operation, ideal for heavy structural steel cutting and fabrication workshops.",
+    "image_url": "img/wt117.jpg"
+  },
+  {
+    "sku": "WD-PICKL-GEL",
+    "title": "9\" Yellow Polishing Wheel",
+    "category": "safety",
+    "price": 220.00,
+    "stock": 60,
+    "description": "225mm treated pleated cotton polishing wheel with 1\" arbor. Designed for final finish polishing of stainless steel surfaces to achieve mirror-like reflectivity.",
+    "image_url": "img/wt118.jpg"
+  },
+  {
+    "sku": "WD-SPAT-SPRAY",
+    "title": "Blue Polishing Compound Bar",
+    "category": "safety",
+    "price": 65.00,
+    "stock": 150,
+    "description": "1000g solid block blue polishing compound specifically formulated for stainless steel and brass finishing. Produces high-luster satin to mirror finishes when applied correctly.",
+    "image_url": "img/wt119.jpg"
+  },
+  {
+    "sku": "WD-MAG-SQ90",
+    "title": "5\" Red Scratch Removal Disc",
+    "category": "safety",
+    "price": 85.00,
+    "stock": 120,
+    "description": "125x22.23mm non-woven nylon fiber disc in red grade. Effective scratch removal and surface blending without altering part dimensions or creating deep gouges.",
+    "image_url": "img/wt120.jpg"
+  },
+  {
+    "sku": "WD-CLMP-FC",
+    "title": "Jumbo Yellow Polishing Wheel 14\"",
+    "category": "safety",
+    "price": 450.00,
+    "stock": 35,
+    "description": "Industrial jumbo 14\" yellow polishing wheel for large surface area finishing. Constructed with durable cotton layers for consistent pressure distribution during polishing.",
+    "image_url": "img/wt118.jpg"
+  },
+  {
+    "sku": "WD-GAUGE-WD",
+    "title": "Weld Fillet & Gap Gauge",
+    "category": "safety",
+    "price": 195.00,
+    "stock": 90,
+    "description": "Precision weld inspection gauge featuring both metric and imperial measurements. Essential tool for QC inspection of fillet weld sizes and root gap verification.",
+    "image_url": "img/50.jpg"
+  },
+  {
+    "sku": "WD-SLEEVE-FR",
+    "title": "Flame-Retardant Arm Sleeves",
+    "category": "safety",
+    "price": 125.00,
+    "stock": 140,
+    "description": "Breathable para-aramid arm sleeves providing flame retardant protection. Lightweight design allows airflow while preventing spark burns during overhead welding positions.",
+    "image_url": "img/w310.jpg"
+  }
+]
